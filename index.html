@@ -590,7 +590,190 @@ button.photo-moto { width: 64px; height: 64px; }
 .regles-points i { width: 22px; text-align: center; color: var(--jaune); margin-top: 2px; flex: none; }
 .alerte.rouge { background: #fdecea; color: #8a1c13; }
 .alerte.rouge i { color: #d92d20; }
+.etapes-paie{display:flex;flex-direction:column}
+.etapes-paie>div{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.35}
+.etapes-paie>div>b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--bleu,#1c2430);color:#fff;display:grid;place-items:center;font-size:14px}
+.etapes-paie>a.btn{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.onglets-paie{display:flex;gap:6px;background:#f2f2f4;border-radius:14px;padding:4px;margin:6px 0 14px}
+.onglets-paie button{flex:1;height:42px;border-radius:11px;font-weight:600;font-size:15px;color:var(--gris,#5b6472)}
+.onglets-paie button.actif{background:#fff;color:var(--bleu,#1c2430);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.numeros-fik{display:flex;flex-direction:column;gap:8px;margin:8px 0 14px}
+.num-fik{display:flex;align-items:center;gap:12px;text-align:left;padding:12px 14px;border-radius:14px;background:#f6f6f8;border:2px solid transparent;width:100%}
+.num-fik.actif{border-color:var(--bleu,#1c2430)}
+.num-fik>i{width:12px;height:36px;border-radius:6px;flex:none}
+.num-fik>span{flex:1;display:flex;flex-direction:column}
+.num-fik>span small{font-size:16px;letter-spacing:.5px;color:var(--bleu,#1c2430)}
+.num-fik>em{font-style:normal;font-size:13px;color:var(--gris,#5b6472);white-space:nowrap}
 
+.tuiles-reseaux{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 4px}
+.tuile-reseau{position:relative;display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:8px 8px 10px;border-radius:20px;background:#fff;
+  border:3px solid #e6e8ec;text-align:center;transition:transform .12s, box-shadow .12s, border-color .12s}
+.tuile-reseau .logo-reseau{display:grid;place-items:center;height:104px;border-radius:14px;overflow:hidden}
+.tuile-reseau .logo-reseau img{display:block;height:104px;width:auto;max-width:100%;object-fit:contain}
+.tuile-reseau .logo-reseau em{font-style:normal;font-weight:800;font-size:26px;color:#fff;letter-spacing:.5px}
+.tuile-reseau b{font-size:17px;color:#1c2430}
+.tuile-reseau .coche{position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:50%;background:#1c2430;color:#fff;display:none;place-items:center;font-size:15px;box-shadow:0 0 0 3px #fff}
+.tuile-reseau.actif{border-color:#1c2430;transform:scale(1.02);box-shadow:0 6px 18px rgba(0,0,0,.15)}
+.tuile-reseau.actif .coche{display:grid}
+
+.compte-pin{position:relative;width:120px;height:120px;margin:8px auto 0}
+.compte-pin svg{width:120px;height:120px;transform:rotate(-90deg)}
+.compte-pin circle{fill:none;stroke-width:10}
+.compte-pin .fond{stroke:#eceef1}
+.compte-pin .reste{stroke:#ff7a1a;stroke-linecap:round;transition:stroke-dashoffset .25s linear}
+.compte-pin b{position:absolute;inset:0;display:grid;place-items:center;font-size:40px;color:#1c2430}
+
+/* ---- Finitions UI/UX ---- */
+a.ligne { color: inherit; text-decoration: none; }
+.personne .nom.nom-2l { font-size: 20px; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.onglets button { color: #66748a; }
+.onglets button.actif { color: var(--bleu); }
+:focus-visible { outline: 3px solid var(--jaune); outline-offset: 2px; }
+button, a, .tuile-reseau { -webkit-tap-highlight-color: transparent; }
+.btn:active { transform: scale(.98); }
+.suivi-etapes span { font-size: 13.5px; }
+input, select, textarea { font-size: max(16px, 1em); }
+.plaque { flex-wrap: nowrap; gap: 14px; }
+.plaque .photo-moto { width: 64px; height: 64px; border-radius: 14px; }
+.plaque-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.plaque-txt > div { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.plaque .plaque-txt .muted { width: auto; }
+/* Chauffeur : l'interrupteur est l'action principale de l'écran */
+.allumage { background: #fff7f0; border: 1.5px solid #ffe2cc; border-radius: 20px; padding: 14px 16px; margin-bottom: 14px; }
+.allumage:not(.on) .interrupteur-rond { background: var(--jaune); color: #fff; box-shadow: 0 8px 22px rgba(255,122,26,.35); }
+.allumage.on { background: #effaf2; border-color: #c9ecd3; }
+.alerte-gps { display: flex; gap: 10px; align-items: flex-start; margin: 4px 0 8px; padding: 10px 12px; border-radius: 12px; background: #fff4e8; color: #8a4b12; font-size: 14px; line-height: 1.35; }
+
+/* Carte participative */
+.contrib { border: 1.5px dashed #ffc999; background: #fffaf5; border-radius: 18px; padding: 14px; margin: 0 0 12px; }
+.contrib-tete { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 10px; }
+.contrib-tete > i { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--jaune); color: #fff; display: grid; place-items: center; font-size: 17px; }
+.contrib-tete b { display: block; font-size: 17px; line-height: 1.25; }
+.contrib-tete span { display: block; font-size: 14px; color: var(--gris); line-height: 1.35; margin-top: 2px; }
+.contrib input { width: 100%; padding: 13px 14px; border-radius: 14px; border: 1.5px solid #ecd9c8; background: #fff; font-size: 16px; }
+.contrib input:focus { outline: none; border-color: var(--jaune); }
+.contrib-btns { display: flex; gap: 10px; margin-top: 10px; }
+.contrib-btns .btn { min-height: 48px; font-size: 17px; }
+.contrib-btns .btn-lien { color: var(--gris); flex: 0 0 34%; }
+
+/* ---- Émotion ---- */
+.salut { font-size: 15px; font-weight: 700; color: var(--jaune); margin: 2px 0 0; }
+.salut span { color: var(--gris); font-weight: 600; }
+.approche { margin: 2px 2px 14px; }
+.approche .barre { position: relative; height: 8px; border-radius: 4px; background: #f3e6da; margin-top: 16px; }
+.approche .barre > i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; background: var(--jaune); transition: width 1.2s ease; }
+.approche .barre > span { position: absolute; top: -15px; transform: translateX(-50%); width: 30px; height: 30px; border-radius: 50%; background: #fff; box-shadow: var(--ombre); display: grid; place-items: center; color: var(--jaune); font-size: 15px; transition: left 1.2s ease; }
+button.partage { display: flex; width: 100%; gap: 12px; align-items: center; text-align: left; border: 1.5px solid #c8efd6; background: #f1fbf4; border-radius: 16px; padding: 12px 14px; margin: 0 0 10px; }
+button.partage > i { width: 36px; height: 36px; border-radius: 50%; background: var(--vert); color: #fff; display: grid; place-items: center; flex: none; }
+button.partage b { display: block; font-size: 16px; } button.partage em { font-style: normal; font-size: 13.5px; color: var(--gris); }
+.pilule-securite { position: fixed; z-index: 600; top: calc(16px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); max-width: calc(100% - 150px); display: flex; gap: 8px; align-items: center;
+  background: #fff; color: #16803a; font-weight: 700; font-size: 13px; line-height: 1.25; padding: 10px 14px; border-radius: 999px; box-shadow: 0 6px 16px rgba(0,0,0,.14); white-space: nowrap; }
+.bravo { text-align: center; padding: 4px 0 6px; }
+.bravo .coche { display: inline-grid; place-items: center; width: 70px; height: 70px; border-radius: 50%; background: var(--vert); color: #fff; font-size: 32px;
+  box-shadow: 0 0 0 8px #fff, 0 0 0 16px rgba(34,176,75,.16); animation: rebond .7s cubic-bezier(.3,1.6,.5,1) both; }
+.bravo b { display: block; font-size: 22px; margin-top: 12px; line-height: 1.2; } .bravo em { font-style: normal; color: var(--gris); font-size: 14.5px; }
+@keyframes rebond { from { transform: scale(.3); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.mots-note { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 0 0 12px; }
+.mots-note button { border: 1.5px solid #e4e7eb; border-radius: 999px; padding: 8px 13px; font-size: 14.5px; font-weight: 600; background: #fff; }
+.mots-note button.on { background: #fff1e5; border-color: #ffb37a; color: #b34a05; }
+canvas.confettis { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 3000; }
+@media (pointer: coarse) { #pile-carte .zoom { display: none; } }
+@media (prefers-reduced-motion: reduce) { .bravo .coche { animation: none; } .approche .barre > i, .approche .barre > span { transition: none; } }
+.guidage { position: fixed; z-index: 600; top: calc(14px + env(safe-area-inset-top)); left: 14px; right: 82px; display: flex; gap: 12px; align-items: center; background: var(--bleu); color: #fff; border-radius: 18px; padding: 10px 14px; box-shadow: 0 8px 20px rgba(0,0,0,.25); }
+.guidage .fleche { width: 42px; height: 42px; border-radius: 12px; background: rgba(255,255,255,.1); display: grid; place-items: center; font-size: 22px; color: var(--jaune); flex: none; }
+.guidage b { display: block; font-size: 21px; line-height: 1.1; } .guidage em { display: block; font-style: normal; font-size: 13.5px; color: #c9d1dc; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.guidage .txt { min-width: 0; }
+
+
+/* ===== Motos en ligne, destination, partage et ajout de lieux ===== */
+.moto-libre { width: 30px; height: 60px; filter: drop-shadow(0 3px 4px rgba(28,36,48,.35)); transition: transform .4s; }
+.moto-libre svg { display: block; }
+.champ-dest .sur-carte { width: 44px; height: 44px; border-radius: 14px; background: #fff; color: var(--jaune, #ff7a1a); font-size: 18px; flex: none; box-shadow: 0 2px 6px rgba(0,0,0,.08); }
+.actions-rapides { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 8px 0 6px; padding-bottom: 2px; }
+.actions-rapides::-webkit-scrollbar { display: none; }
+.actions-rapides button { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 16px; border-radius: 21px; background: #f2f2f4; font-size: 15px; font-weight: 600; color: #1c2430; }
+.actions-rapides i { color: var(--jaune, #ff7a1a); } .actions-rapides .fa-whatsapp { color: #25d366; }
+.astuce-drapeau { margin: 8px 2px 0; font-size: 14px; color: var(--gris, #6b7a90); }
+/* Viseur « destination » façon épingle : carré orange + tige, se soulève quand la carte bouge */
+.viseur { transform: translate(-50%, -100%) !important; }
+.viseur span { width: 58px !important; height: 58px !important; border-radius: 17px !important; transform: none !important; background: #ff7a1a !important; border: 4px solid #fff !important;
+  box-shadow: 0 8px 20px rgba(28,36,48,.25) !important; }
+.viseur span i { transform: none !important; color: #fff !important; font-size: 22px !important; }
+.viseur::before { content: ''; position: absolute; left: 50%; top: 100%; width: 4px; height: 22px; margin-left: -2px; background: #1c2430; border-radius: 2px; }
+.viseur::after { bottom: -26px !important; }
+/* Ajouter un lieu */
+body.ajout-lieu #feuille, body.ajout-lieu .masquable, body.ajout-lieu #onglets, body.ajout-lieu #page, body.ajout-lieu #btn-plein,
+body.ajout-lieu .pile-droite, body.ajout-lieu .pile-gauche, body.ajout-lieu #viseur, body.ajout-lieu #bandeau-carte, body.ajout-lieu .pilule-securite { display: none !important; }
+.al-haut { position: fixed; z-index: 1200; left: 0; right: 0; top: 0; padding: calc(16px + env(safe-area-inset-top)) 16px 18px; background: #fff; border-radius: 0 0 26px 26px;
+  text-align: center; font-size: 19px; font-weight: 600; color: #1c2430; box-shadow: 0 4px 18px rgba(28,36,48,.08); }
+.al-epingle { position: fixed; z-index: 1150; left: 50%; top: calc((100dvh - var(--al-h, 340px)) / 2 + 40px); transform: translate(-50%, -100%); display: flex; flex-direction: column; align-items: center;
+  pointer-events: none; transition: transform .18s ease-out; }
+.al-epingle span { width: 60px; height: 60px; border-radius: 18px; background: #ff7a1a; border: 5px solid #fff; display: grid; place-items: center; color: #fff; font-size: 26px;
+  box-shadow: 0 10px 24px rgba(28,36,48,.22); }
+.al-epingle .tige { width: 4px; height: 26px; background: #1c2430; border-radius: 2px; }
+.al-epingle .ombre { position: absolute; bottom: -4px; width: 14px; height: 6px; border-radius: 50%; background: rgba(0,0,0,.25); }
+.al-epingle.leve { transform: translate(-50%, calc(-100% - 14px)); } .al-epingle.leve .ombre { transform: translateY(14px) scale(1.4); opacity: .6; }
+.al-rond { position: fixed; z-index: 1150; bottom: calc(var(--al-h, 340px) + 16px); width: 60px; height: 60px; border-radius: 50%; background: #fff; box-shadow: 0 6px 18px rgba(28,36,48,.16);
+  display: grid; place-items: center; font-size: 22px; color: #1c2430; }
+.al-rond.gauche { left: 14px; } .al-rond.droite { right: 14px; } .al-rond.droite i { transform: scaleX(-1); }
+.al-feuille { position: fixed; z-index: 1200; left: 0; right: 0; bottom: 0; background: #fff; border-radius: 28px 28px 0 0; box-shadow: 0 -6px 26px rgba(28,36,48,.10);
+  padding: 22px 20px calc(18px + env(safe-area-inset-bottom)); max-width: 640px; margin: 0 auto; }
+.al-feuille h2 { margin: 0; font-size: 27px; line-height: 1.12; font-weight: 800; letter-spacing: -.02em; color: #1c2430; }
+.al-feuille > p { margin: 4px 0 8px; font-size: 16px; color: #1c2430; }
+.al-ligne { display: flex; align-items: center; gap: 16px; width: 100%; min-height: 62px; border-bottom: 1px solid #eef0f2; text-align: left; font-size: 19px; color: #1c2430; }
+.al-ligne > i:first-child { width: 26px; text-align: center; font-size: 21px; }
+.al-ligne span, .al-ligne input { flex: 1; min-width: 0; } .al-ligne .vide { color: #1c2430; }
+.al-ligne input { border: 0; outline: none; font-size: 19px; background: none; height: 60px; color: #1c2430; }
+.al-ligne input::placeholder { color: #a3a9b2; } .al-ligne .chev { color: #1c2430; font-size: 15px; }
+.al-squelette { height: 22px; border-radius: 11px; background: linear-gradient(90deg, #eef0f2 0%, #f8f9fa 50%, #eef0f2 100%); background-size: 200% 100%; animation: squelette 1.2s linear infinite; }
+@keyframes squelette { to { background-position: -200% 0; } }
+.al-envoyer { display: block; width: 100%; height: 60px; margin-top: 18px; border-radius: 30px; background: #ff7a1a; color: #fff; font-size: 20px; font-weight: 600; }
+.al-envoyer:disabled { opacity: .45; }
+.al-types { position: fixed; z-index: 1300; inset: 0; background: #fff; display: flex; flex-direction: column; padding-top: env(safe-area-inset-top); }
+.al-types header { display: grid; grid-template-columns: 48px 1fr 48px; align-items: center; padding: 14px 12px 8px; }
+.al-types header button { width: 48px; height: 48px; font-size: 22px; color: #1c2430; } .al-types header h2 { margin: 0; text-align: center; font-size: 21px; color: #1c2430; }
+.al-cherche { display: flex; align-items: center; gap: 14px; margin: 6px 16px 10px; height: 58px; border-radius: 29px; background: #efefef; padding: 0 22px; }
+.al-cherche i { font-size: 19px; color: #1c2430; } .al-cherche input { flex: 1; border: 0; outline: none; background: none; font-size: 18px; min-width: 0; color: #1c2430; }
+.al-liste { flex: 1; overflow-y: auto; padding: 4px 16px 110px; -webkit-overflow-scrolling: touch; }
+.al-type { display: flex; align-items: center; gap: 16px; width: 100%; padding: 8px 0; text-align: left; }
+.al-type .ic { width: 52px; height: 52px; border-radius: 15px; background: #efefef; display: grid; place-items: center; font-size: 20px; color: #ff7a1a; flex: none; }
+.al-type .txt { flex: 1; font-size: 18px; color: #1c2430; }
+.al-type .case { width: 34px; height: 34px; border-radius: 10px; background: #efefef; display: grid; place-items: center; color: transparent; flex: none; }
+.al-type.on .case { background: #ff7a1a; color: #fff; } .al-type.on .ic { background: #fff0e4; }
+.al-bas { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(rgba(255,255,255,0), #fff 30%); }
+.al-bas .al-envoyer { margin: 0; max-width: 640px; margin: 0 auto; }
+/* Lieux sur la carte : pastille + nom (le nom apparaît en zoomant) */
+.pt-lieu { position: relative; width: 30px; height: 30px; }
+.pt-lieu > span { width: 30px; height: 30px; border-radius: 50%; background: var(--c); border: 2.5px solid #fff; display: grid; place-items: center; color: #fff; font-size: 13px; box-shadow: 0 2px 6px rgba(0,0,0,.3); }
+.pt-lieu.attente > span { border-style: dashed; border-color: #1c2430; background: #fff; color: var(--c); }
+.pt-lieu > b { position: absolute; left: 50%; top: 33px; transform: translateX(-50%); white-space: nowrap; max-width: 170px; overflow: hidden; text-overflow: ellipsis;
+  font: 700 12.5px/1.15 Inter, system-ui, sans-serif; color: #1c2430; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; display: none; text-align: center; }
+.pt-lieu > b small { display: block; font-weight: 600; font-size: 10.5px; color: #8a5a00; }
+.noms-lieux .pt-lieu > b, .pt-lieu.attente > b { display: block; }
+
+/* Moto Fikisha à côté de « Où allez-vous ? » */
+.entete-accueil { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.ea-txt { flex: 1; min-width: 0; } .ea-txt .titre-feuille { margin-bottom: 4px; }
+.carte-moto-fk { flex: none; width: 124px; display: flex; flex-direction: column; align-items: center; gap: 3px; text-align: center; }
+.cmf-visuel { width: 124px; aspect-ratio: 1.55; border-radius: 22px; background: linear-gradient(160deg, #f4f4f6, #e8e9ed); display: grid; place-items: center; overflow: hidden; }
+.cmf-visuel .moto-fk-svg { width: 92%; height: auto; display: block; }
+.cmf-txt small { color: #6b7a90; font-size: 12.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.mini-spin { width: 12px !important; height: 12px !important; border-width: 2px !important; }
+@media (max-width: 340px) { .carte-moto-fk, .cmf-visuel { width: 100px; } }
+/* Carte qui suit la boussole : on peut la faire glisser au doigt */
+body.carte-tournee #carte { touch-action: none; }
+body.suivi-libre [data-a="recentrer"] { background: #ff7a1a !important; color: #fff !important; }
+
+/* Écran « Moto Fikisha » au lancement (2 secondes après le logo) */
+.lancement.sortie { opacity: 0; transform: scale(.94); transition: opacity .25s, transform .25s; }
+.lancement-moto { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; width: min(92vw, 520px); }
+.lm-visuel { width: 100%; animation: moto-arrive .9s cubic-bezier(.2, .8, .2, 1) both; }
+.lm-visuel .moto-lancement-svg { width: 100%; height: auto; display: block; }
+.lancement-moto h1 { margin: 6px 0 0; font-size: clamp(38px, 11vw, 56px); font-weight: 900; letter-spacing: -.03em; color: #1c2430; line-height: 1; animation: monter .5s .45s both; }
+.lancement-moto h1 span { color: #ff7a1a; }
+.lancement-moto p { margin: 4px 0 0; font-size: 17px; font-weight: 600; color: #8a93a0; animation: monter .5s .6s both; }
+@keyframes moto-arrive { from { transform: translateX(-70vw); opacity: 0; } 70% { transform: translateX(3%); opacity: 1; } to { transform: none; } }
+@keyframes monter { from { transform: translateY(14px); opacity: 0; } to { transform: none; opacity: 1; } }
 </style>
 </head>
 <body>
@@ -796,12 +979,68 @@ async function adresseDe(lat, lng) {
     cacheAdresses.set(cle, txt); return txt;
   } catch (e) { return 'Position actuelle'; }
 }
+// Prénom : « KABEYA ILUNGA PATRICK » (format officiel, prénom à la fin) → Patrick ; « Grace Mbuyi » (tapé par le client) → Grace
+const prenom = n => { const t = String(n || '').trim(), m = t.split(/\s+/); const x = (t && t === t.toUpperCase() ? m[m.length - 1] : m[0]) || ''; return x.charAt(0).toUpperCase() + x.slice(1).toLowerCase(); };
+const estSoir = () => { const h = new Date().getHours() + new Date().getMinutes() / 60; return h >= 18.5 || h < 5.5; };
+const salutation = () => estSoir() ? 'Bonsoir' : 'Bonjour';
+/* Centre un point au milieu de la partie VISIBLE de la carte (entre les boutons du haut et la feuille du bas) */
+function centrerVisible(ll, zoom) {
+  if (!CARTE) return;
+  const hf = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--h-feuille')) || 0;
+  const bas = Math.max(200, innerHeight - hf), dy = innerHeight / 2 - (84 + bas) / 2;
+  CARTE.setView(ll, zoom ?? CARTE.getZoom(), { animate: false });
+  if (Math.abs(dy) > 4) CARTE.panBy([0, dy], { animate: false });
+}
+/* Fête l'arrivée : des confettis tombent une fois, puis disparaissent */
+function confettis() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = document.createElement('canvas'); c.className = 'confettis'; c.width = innerWidth * 2; c.height = innerHeight * 2; document.body.appendChild(c);
+  const x = c.getContext('2d'); x.scale(2, 2);
+  const cs = ['#ff7a1a', '#22b04b', '#f4c430', '#2f7cf6', '#e94b6a', '#1c2430'];
+  const ps = Array.from({ length: 110 }, () => ({ x: Math.random() * innerWidth, y: -20 - Math.random() * innerHeight * .5, v: 2 + Math.random() * 3, r: Math.random() * 6, vr: (Math.random() - .5) * .3, c: cs[Math.random() * cs.length | 0], w: 6 + Math.random() * 5, h: 3 + Math.random() * 3, o: Math.random() * 6 }));
+  const t0 = performance.now();
+  (function image(t) {
+    const e = (t - t0) / 1000; x.clearRect(0, 0, innerWidth, innerHeight);
+    ps.forEach(p => { p.y += p.v; p.x += Math.sin(e * 2 + p.o) * .8; p.r += p.vr; x.save(); x.translate(p.x, p.y); x.rotate(p.r); x.globalAlpha = Math.max(0, 1 - Math.max(0, e - 2.2)); x.fillStyle = p.c; x.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); x.restore(); });
+    if (e < 3.2) requestAnimationFrame(image); else c.remove();
+  })(t0);
+}
 const distanceM = (a, b) => {
   const R = 6371000, r = x => x * Math.PI / 180;
   const dLat = r(b.lat - a.lat), dLng = r(b.lng - a.lng);
   const h = Math.sin(dLat / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(b.lat)) * Math.sin(dLng / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(h));
 };
+
+/* ---------- Carte participative : nommer un endroit que la carte ne connaît pas (toujours facultatif) ---------- */
+const CONTRIB = {
+  CLE: 'fikisha-endroits-demandes',
+  liste() { try { return JSON.parse(localStorage.getItem(this.CLE) || '[]').filter(x => Date.now() - x.t < 30 * 86400000); } catch (e) { return []; } },
+  dejaDemande(p) { return this.liste().some(x => distanceM(x, p) < 80); },
+  marquer(p) { try { const l = this.liste(); l.push({ lat: p.lat, lng: p.lng, t: Date.now() }); localStorage.setItem(this.CLE, JSON.stringify(l.slice(-200))); } catch (e) {} },
+  // L'endroit a-t-il déjà un nom ? (lieu validé Fikisha, sinon lieu nommé sur OpenStreetMap à moins de 50 m)
+  async nomConnu(p) {
+    const n = await rpc('endroit_connu', { p_lat: p.lat, p_lng: p.lng }).catch(() => null); if (n) return n;
+    try {
+      const r = await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=18&accept-language=fr&lat=${p.lat}&lon=${p.lng}`);
+      const d = await r.json();
+      if (d && d.name && !['highway', 'place', 'boundary', 'landuse'].includes(d.category) && distanceM(p, { lat: Number(d.lat), lng: Number(d.lon) }) < 50) return d.name;
+    } catch (e) {}
+    return null;
+  },
+  async aDemander(p) { if (!p || p.lat == null || this.dejaDemande(p)) return false; return !(await this.nomConnu(p)); },
+  etat: {}, apres: () => {},
+  demander(id, p, moment) { this.etat[id] = { p, moment, texte: '' }; },
+  vider() { this.etat = {}; },
+  bloc(id, titre, sous, exemple) {
+    if (!this.etat[id]) return '';
+    return `<div class="contrib" id="contrib-${id}"><div class="contrib-tete"><i class="fa-solid fa-map-pin"></i><div><b>${titre}</b><span>${sous}</span></div></div>
+      <input id="nom-${id}" maxlength="120" autocomplete="off" placeholder="${exemple}" enterkeyhint="send" value="${esc(this.etat[id].texte || '')}">
+      <div class="contrib-btns"><button class="btn btn-lien" data-a="contrib_passer" data-v="${id}">Passer</button><button class="btn btn-jaune" data-a="contrib_envoyer" data-v="${id}">Envoyer</button></div></div>`;
+  },
+  async envoyer(nom, p, moment) { return rpc('nommer_endroit', { p_nom: nom, p_lat: p.lat, p_lng: p.lng, p_moment: moment }); },
+};
+
 
 /* ---------- Carte ---------- */
 let CARTE = null;
@@ -812,7 +1051,8 @@ function creerCarte() {
   return CARTE;
 }
 /* Fond de carte avec bascule automatique si le premier serveur refuse les images */
-let fondChoisi = (() => { try { const f = localStorage.getItem('moto-fond'); return NYWELE.FONDS[f] ? f : 'plan'; } catch (e) { return 'plan'; } })();
+let fondChoisi = (() => { const auto = (() => { const h = new Date().getHours() + new Date().getMinutes() / 60; return h >= 18.5 || h < 5.5; })() && NYWELE.FONDS.bleu ? 'bleu' : 'plan';
+  try { const f = localStorage.getItem('moto-fond'); return NYWELE.FONDS[f] ? f : auto; } catch (e) { return auto; } })();
 const CARTES = new Set();
 let styleBase = null;
 /* Carte propre : on retire bâtiments, points d'intérêt et petits dessins ; le thème « bleu » repeint tout en bleu foncé */
@@ -985,7 +1225,7 @@ document.addEventListener('click', e => {
 /* ---------- Feuille du bas : glisser vers le bas pour voir la carte, vers le haut pour la rouvrir ---------- */
 function rendreGlissable(f) {
   let y0 = null, dy = 0, depart = 0, poignee = false;
-  const majHauteur = () => { const h = Math.max(0, innerHeight - f.getBoundingClientRect().top); document.documentElement.style.setProperty('--h-feuille', h + 'px'); document.body.classList.toggle('feuille-haute', h > innerHeight - 300); document.body.classList.toggle('feuille-tres-haute', h > innerHeight - 190); };
+  const majHauteur = () => { const h = Math.max(0, innerHeight - f.getBoundingClientRect().top); document.documentElement.style.setProperty('--h-feuille', h + 'px'); document.body.classList.toggle('feuille-haute', h > innerHeight - 430); document.body.classList.toggle('feuille-tres-haute', h > innerHeight - 230); };
   const appliquer = replier => { f.classList.toggle('repliee', replier); f.style.transform = ''; if (!replier) f.scrollTop = 0; setTimeout(majHauteur, 300); };
   f.addEventListener('pointerdown', e => {
     const surPoignee = e.target.closest('.poignee');
@@ -1194,6 +1434,12 @@ function marcher(m, oui, vitesse = null) {
   if (v && oui && vitesse != null && !isNaN(vitesse)) v.style.setProperty('--tour', Math.min(.4, Math.max(.07, 1.2 / (vitesse + 1))).toFixed(2) + 's');
 }
 /* Trace la route sur la carte avec une bulle de temps (style Yango) */
+/* Cadre la route dans la partie visible de la carte : sous les boutons du haut, au-dessus de la feuille du bas */
+function cadrerRoute(points) {
+  const hf = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--h-feuille')) || 200;
+  const bas = Math.min(hf + 20, innerHeight - 270);
+  CARTE.fitBounds(L.latLngBounds(points).pad(0.1), { paddingTopLeft: [70, 140], paddingBottomRight: [100, Math.max(80, bas)], maxZoom: 17 });
+}
 function traceRoute() {
   let ligne = null, fond = null, bulle = null, etiquette = null, eclaires = [];
   return {
@@ -1206,15 +1452,13 @@ function traceRoute() {
       if (fond) fond.remove(); if (ligne) ligne.remove();
       fond = L.polyline(it.points, { color: '#ffffff', weight: 11, opacity: 1 }).addTo(CARTE);
       ligne = L.polyline(it.points, { color: couleur, weight: 6, opacity: 1, dashArray: it.direct || pointilles ? '10 10' : null }).addTo(CARTE);
-      if (!bulles) { if (cadrer) CARTE.fitBounds(L.latLngBounds(it.points).pad(0.25), { paddingTopLeft: [0, 110], paddingBottomRight: [0, 200], maxZoom: 17 }); return it; }
-      const pos = bulleSur === 'depart' ? [de.lat, de.lng] : [vers.lat, vers.lng];
-      if (!bulle) bulle = L.marker(pos, { icon: ICONES.bulleTemps(minutes(it.duree), true), interactive: false, zIndexOffset: 900 }).addTo(CARTE);
-      else { bulle.setLatLng(pos); bulle.setIcon(ICONES.bulleTemps(minutes(it.duree), true)); }
-      const arrivee = 'arrivée à ' + heure(Date.now() + it.duree * 1000);
-      const autre = bulleSur === 'depart' ? [vers.lat, vers.lng] : [de.lat, de.lng];
+      if (!bulles) { if (cadrer) cadrerRoute(it.points); return it; }
+      if (bulle) { bulle.remove(); bulle = null; }
+      const arrivee = `${minutes(it.duree)} min · arrivée ${heure(Date.now() + it.duree * 1000)}`;
+      const autre = [vers.lat, vers.lng];
       if (!etiquette) etiquette = L.marker(autre, { icon: ICONES.bulleTexte(arrivee, true), interactive: false, zIndexOffset: 800 }).addTo(CARTE);
       else { etiquette.setLatLng(autre); etiquette.setIcon(ICONES.bulleTexte(arrivee, true)); }
-      if (cadrer) CARTE.fitBounds(L.latLngBounds(it.points).pad(0.25), { paddingTopLeft: [0, 110], paddingBottomRight: [0, 200], maxZoom: 17 });
+      if (cadrer) cadrerRoute(it.points);
       return it;
     },
     effacer() { [ligne, fond, bulle, etiquette].forEach(x => x && x.remove()); ligne = fond = bulle = etiquette = null; eclaires.forEach(m => orienter(m, null)); eclaires = []; }
@@ -1222,9 +1466,18 @@ function traceRoute() {
 }
 /* Guidage vocal : annonce chaque manœuvre à l'approche */
 function guideVocal() {
-  let etapes = [], dites = new Set();
+  let etapes = [], dites = new Set(), passees = new Set();
   return {
-    charger(it) { etapes = it.etapes || []; },
+    charger(it) { etapes = it.etapes || []; passees = new Set(); },
+    // Prochaine manœuvre (pour le bandeau de guidage) : la première étape pas encore franchie
+    prochaine(p) {
+      for (let i = 1; i < etapes.length; i++) {
+        if (passees.has(i)) continue;
+        const d = distanceM(p, etapes[i]); if (d < 25) { passees.add(i); continue; }
+        return { texte: etapes[i].texte, d, derniere: i === etapes.length - 1 };
+      }
+      return null;
+    },
     position(p) {
       for (let i = 1; i < etapes.length; i++) {
         const e = etapes[i], d = distanceM(p, e), cle = i + ':' + (d < 60 ? 'pres' : 'loin');
@@ -1322,17 +1575,51 @@ const motsModele = texte => [...new Set(normaliser(texte).split(' ').filter(w =>
 /* ---------- Application installable (PWA) et notifications même appli fermée ---------- */
 const PUSH_PUBLIC = 'BPVHq41v19H13kH3iUT-qSxRLx33310AKJL4OvalWmIEClWyIkI63gdq6hBehGtnFUjivjsqex7LnX8_3UZwjcY';
 const estIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent);
-const estInstallee = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+// Application native (Android / iPhone, via Capacitor) : notifications Firebase au lieu du « web push »
+const NATIF = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+const pushNatif = () => (window.FIKISHA_FCM !== false) && window.Capacitor?.Plugins?.PushNotifications;
+const NOTIF_NATIF = { etat: 'default', pret: false };
+const estInstallee = () => NATIF || matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+if (NATIF) document.documentElement.classList.add('natif');
 const swPret = (async () => {
-  if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return null;
+  if (NATIF || !('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return null;
   try { return await navigator.serviceWorker.register('./sw.js', { scope: './' }); } catch (e) { console.warn('service worker', e); return null; }
 })();
 const versOctets = b => { const s = atob((b + '='.repeat((4 - b.length % 4) % 4)).replace(/-/g, '+').replace(/_/g, '/')); return Uint8Array.from(s, c => c.charCodeAt(0)); };
 function etatNotifications() {
+  if (NATIF) return pushNatif() ? NOTIF_NATIF.etat : 'non';
   if (!('Notification' in window) || !('PushManager' in window) || !('serviceWorker' in navigator)) return estIOS() && !estInstallee() ? 'ios' : 'non';
   return Notification.permission; // granted | denied | default
 }
+// Notifications de l'application native : canaux Android (la course sonne avec une longue sonnerie), jeton Firebase enregistré
+async function activerNotificationsNatives(demander) {
+  const P = pushNatif(); if (!P) { if (demander) toast('Notifications indisponibles dans cette version de l’application.', true); return false; }
+  let perm = (await P.checkPermissions()).receive;
+  if (perm !== 'granted' && demander) perm = (await P.requestPermissions()).receive;
+  NOTIF_NATIF.etat = perm === 'granted' ? 'granted' : perm === 'denied' ? 'denied' : 'default';
+  if (perm !== 'granted') { if (demander && perm === 'denied') toast('Notifications bloquées : autorisez-les dans Réglages → Applications → Fikisha → Notifications.', true); return false; }
+  try {
+    await P.createChannel({ id: 'courses', name: 'Nouvelles courses', description: 'Sonne comme un appel quand une course arrive', importance: 5, visibility: 1, sound: 'sonnerie.wav', vibration: true, lights: true, lightColor: '#FF7A1A' });
+    await P.createChannel({ id: 'general', name: 'Messages et suivi', description: 'Messages, arrivée de la moto, paiements', importance: 4, visibility: 1, vibration: true });
+  } catch (e) { /* iPhone : pas de canaux */ }
+  if (!NOTIF_NATIF.pret) {
+    NOTIF_NATIF.pret = true;
+    P.addListener('pushNotificationReceived', () => { if (typeof boucle === 'function') boucle(); if (typeof suivre === 'function' && typeof K !== 'undefined' && K.commande) suivre(); });
+    P.addListener('pushNotificationActionPerformed', () => { if (typeof rafraichir === 'function') rafraichir(); if (typeof boucle === 'function') boucle(); });
+  }
+  const jeton = await new Promise((ok, ko) => {
+    const t = setTimeout(() => ko(new Error('Pas de réponse de Firebase')), 20000);
+    P.addListener('registration', x => { clearTimeout(t); ok(x.value); });
+    P.addListener('registrationError', x => { clearTimeout(t); ko(new Error(x.error || 'Firebase')); });
+    P.register();
+  });
+  await rpc('enregistrer_push', { p_endpoint: 'fcm:' + jeton, p_p256dh: 'fcm', p_auth: 'fcm', p_appli: ESPACE });
+  if (demander) toast('Notifications activées : les courses sonnent même application fermée.');
+  return true;
+}
+if (NATIF && pushNatif()) pushNatif().checkPermissions().then(r => { NOTIF_NATIF.etat = r.receive === 'granted' ? 'granted' : r.receive === 'denied' ? 'denied' : 'default'; }).catch(() => {});
 async function activerNotifications(demander = true) {
+  if (NATIF) { try { return await activerNotificationsNatives(demander); } catch (e) { console.warn(e); if (demander) toast('Activation des notifications impossible : ' + nettoyer(e.message), true); return false; } }
   try {
     const etat = etatNotifications();
     if (etat === 'ios') { if (demander) toast('Sur iPhone : ajoutez d’abord Fikisha à l’écran d’accueil (Partager → « Sur l’écran d’accueil »), puis ouvrez-la depuis l’icône.', true); return false; }
@@ -1463,14 +1750,29 @@ async function chargerProfil() {
 }
 let demarre = false;
 const DEBUT = Date.now();
-async function cacherLancement() {
+// Lancement : logo Fikisha, puis « Moto Fikisha » en grand pendant 2 secondes, puis l'appli
+const MOTO_LANCEMENT_SVG = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"40 160 940 550\" class=\"moto-lancement-svg\"> <defs> <linearGradient id=\"ms-orange\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#FFB07A\"/><stop offset=\".35\" stop-color=\"#FF7A1A\"/><stop offset=\"1\" stop-color=\"#D9590A\"/> </linearGradient> <linearGradient id=\"ms-blanc\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\".55\" stop-color=\"#F0F1F3\"/><stop offset=\"1\" stop-color=\"#CDD1D7\"/> </linearGradient> <linearGradient id=\"ms-selle\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#55595F\"/><stop offset=\".25\" stop-color=\"#34373C\"/><stop offset=\"1\" stop-color=\"#16181B\"/> </linearGradient> <linearGradient id=\"ms-chrome\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\".3\" stop-color=\"#D9DDE2\"/><stop offset=\".55\" stop-color=\"#8F969F\"/><stop offset=\".75\" stop-color=\"#E9ECEF\"/><stop offset=\"1\" stop-color=\"#7A818A\"/> </linearGradient> <linearGradient id=\"ms-alu\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#F3F5F7\"/><stop offset=\".6\" stop-color=\"#C3C8CE\"/><stop offset=\"1\" stop-color=\"#8C939C\"/> </linearGradient> <linearGradient id=\"ms-fourche\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"> <stop offset=\"0\" stop-color=\"#8E959E\"/><stop offset=\".4\" stop-color=\"#FFFFFF\"/><stop offset=\"1\" stop-color=\"#9AA1AA\"/> </linearGradient> <radialGradient id=\"ms-pneu\" cx=\".5\" cy=\".5\" r=\".5\"> <stop offset=\".72\" stop-color=\"#2C3035\"/><stop offset=\".9\" stop-color=\"#16181C\"/><stop offset=\"1\" stop-color=\"#0C0D10\"/> </radialGradient> <radialGradient id=\"ms-ombre\" cx=\".5\" cy=\".5\" r=\".5\"> <stop offset=\"0\" stop-color=\"#000\" stop-opacity=\".30\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0\"/> </radialGradient> <linearGradient id=\"ms-reflet\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".95\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/> </linearGradient> <!-- jante alu 5 branches --> <g id=\"ms-roue\"> <circle r=\"140\" fill=\"url(#ms-pneu)\"/> <circle r=\"128\" fill=\"none\" stroke=\"#3A3E44\" stroke-width=\"3\" stroke-dasharray=\"6 9\"/> <circle r=\"104\" fill=\"#1B1D21\"/> <circle r=\"100\" fill=\"none\" stroke=\"url(#ms-alu)\" stroke-width=\"12\"/> <g fill=\"url(#ms-alu)\"> <path d=\"M-9 -20 L-14 -96 L14 -96 L9 -20 Z\"/> <path d=\"M-9 -20 L-14 -96 L14 -96 L9 -20 Z\" transform=\"rotate(72)\"/> <path d=\"M-9 -20 L-14 -96 L14 -96 L9 -20 Z\" transform=\"rotate(144)\"/> <path d=\"M-9 -20 L-14 -96 L14 -96 L9 -20 Z\" transform=\"rotate(216)\"/> <path d=\"M-9 -20 L-14 -96 L14 -96 L9 -20 Z\" transform=\"rotate(288)\"/> </g> <circle r=\"34\" fill=\"url(#ms-alu)\"/><circle r=\"34\" fill=\"none\" stroke=\"#7F868F\" stroke-width=\"2\"/> <circle r=\"12\" fill=\"#5E646C\"/><circle r=\"5\" fill=\"#E5E8EB\"/> </g> </defs> <ellipse cx=\"520\" cy=\"672\" rx=\"420\" ry=\"30\" fill=\"url(#ms-ombre)\"/> <!-- ===== roue arri\u00e8re + amortisseur ===== --> <use href=\"#ms-roue\" x=\"250\" y=\"560\"/> <!-- garde-boue arri\u00e8re noir et bavette --> <path d=\"M96 520 C110 448 200 404 300 420 L296 440 C210 428 132 468 118 528 Z\" fill=\"#1F2226\"/><path d=\"M96 520 L86 556 L104 560 L118 528 Z\" fill=\"#1F2226\"/> <!-- bras oscillant --> <path d=\"M250 560 L520 540\" stroke=\"#1C1F23\" stroke-width=\"22\" stroke-linecap=\"round\"/> <!-- amortisseur arri\u00e8re (ressort) --> <g transform=\"translate(286 452) rotate(14)\"> <rect x=\"-12\" y=\"0\" width=\"24\" height=\"112\" rx=\"6\" fill=\"#26292E\"/> <g stroke=\"url(#ms-chrome)\" stroke-width=\"6\" stroke-linecap=\"round\"> <line x1=\"-15\" y1=\"16\" x2=\"15\" y2=\"22\"/><line x1=\"-15\" y1=\"30\" x2=\"15\" y2=\"36\"/><line x1=\"-15\" y1=\"44\" x2=\"15\" y2=\"50\"/> <line x1=\"-15\" y1=\"58\" x2=\"15\" y2=\"64\"/><line x1=\"-15\" y1=\"72\" x2=\"15\" y2=\"78\"/><line x1=\"-15\" y1=\"86\" x2=\"15\" y2=\"92\"/> </g> <circle cy=\"0\" r=\"10\" fill=\"url(#ms-chrome)\"/><circle cy=\"112\" r=\"10\" fill=\"url(#ms-chrome)\"/> </g> <!-- ===== cadre ===== --> <path d=\"M330 432 L470 410 L620 360 L700 330\" stroke=\"#1C1F23\" stroke-width=\"18\" stroke-linecap=\"round\" fill=\"none\"/> <path d=\"M480 420 L530 540 M620 360 L640 520\" stroke=\"#1C1F23\" stroke-width=\"16\" stroke-linecap=\"round\"/> <!-- porte-bagage arri\u00e8re --> <path d=\"M88 398 L178 398 M88 398 L96 430 L180 432 M124 398 L130 432 M158 398 L162 432\" stroke=\"#202327\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/> <path d=\"M176 432 L218 520\" stroke=\"#202327\" stroke-width=\"10\" stroke-linecap=\"round\"/> <!-- feu arri\u00e8re et clignotant --> <rect x=\"74\" y=\"440\" width=\"34\" height=\"26\" rx=\"8\" fill=\"#D63A3F\"/><rect x=\"78\" y=\"444\" width=\"14\" height=\"8\" rx=\"3\" fill=\"#FF8A8E\"/> <circle cx=\"72\" cy=\"486\" r=\"11\" fill=\"#F29A1D\"/> <!-- ===== moteur ===== --> <g> <path d=\"M498 470 L618 452 L640 560 C640 600 610 626 566 626 L520 626 C490 626 474 604 478 578 Z\" fill=\"url(#ms-alu)\"/> <!-- cylindre \u00e0 ailettes --> <path d=\"M560 452 L640 436 L660 524 L582 540 Z\" fill=\"#B8BEC5\"/> <g stroke=\"#7E858E\" stroke-width=\"5\"> <line x1=\"566\" y1=\"466\" x2=\"644\" y2=\"450\"/><line x1=\"569\" y1=\"480\" x2=\"647\" y2=\"464\"/><line x1=\"572\" y1=\"494\" x2=\"650\" y2=\"478\"/> <line x1=\"575\" y1=\"508\" x2=\"653\" y2=\"492\"/><line x1=\"578\" y1=\"522\" x2=\"656\" y2=\"506\"/> </g> <circle cx=\"540\" cy=\"580\" r=\"34\" fill=\"#DDE1E5\" stroke=\"#8C939C\" stroke-width=\"4\"/> <circle cx=\"540\" cy=\"580\" r=\"12\" fill=\"#9AA1AA\"/> <path d=\"M478 560 L470 610\" stroke=\"#1C1F23\" stroke-width=\"10\" stroke-linecap=\"round\"/> <!-- s\u00e9lecteur / repose-pied --> <path d=\"M500 632 L560 640\" stroke=\"#1C1F23\" stroke-width=\"12\" stroke-linecap=\"round\"/> </g> <!-- ===== \u00e9chappement chrom\u00e9 ===== --> <path d=\"M650 520 C690 560 680 610 620 632 L330 646\" stroke=\"url(#ms-chrome)\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"/> <path d=\"M120 610 C120 596 132 586 150 586 L420 590 C440 590 450 602 450 616 C450 630 440 640 420 640 L150 642 C132 642 120 630 120 616 Z\" fill=\"url(#ms-chrome)\"/> <rect x=\"104\" y=\"598\" width=\"26\" height=\"34\" rx=\"9\" fill=\"#9097A0\"/> <path d=\"M300 590 L300 642\" stroke=\"#9AA1AA\" stroke-width=\"4\" opacity=\".6\"/> <!-- ===== cache lat\u00e9ral : blanc (arri\u00e8re) ===== --> <path d=\"M352 440 L500 418 C520 470 512 520 482 552 L414 560 C386 530 362 490 352 440 Z\" fill=\"url(#ms-blanc)\"/> <path d=\"M370 452 L494 434\" stroke=\"url(#ms-reflet)\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/> <text x=\"446\" y=\"498\" text-anchor=\"middle\" transform=\"rotate(-7 446 498)\" font-family=\"Inter, Arial Black, Arial, sans-serif\" font-weight=\"900\" font-size=\"29\" letter-spacing=\".5\" fill=\"#1C2430\">FIKISHA</text> <rect x=\"402\" y=\"508\" width=\"88\" height=\"6\" rx=\"3\" fill=\"#FF7A1A\" transform=\"rotate(-7 446 498)\"/> <!-- ===== selle longue ===== --> <path d=\"M120 392 C126 372 160 366 220 368 L450 380 C480 382 512 388 520 404 C524 418 512 430 488 432 L330 446 C250 452 170 448 136 438 C116 430 112 410 120 392 Z\" fill=\"url(#ms-selle)\"/> <path d=\"M150 380 C230 374 380 380 500 396\" stroke=\"#6E737A\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" opacity=\".6\"/> <!-- ===== r\u00e9servoir jaune (l'avant) avec la diagonale blanc / jaune ===== --> <path d=\"M488 404 C500 366 560 346 640 344 C690 344 720 360 724 386 C728 418 700 442 650 452 L540 470 C506 474 480 448 488 404 Z\" fill=\"url(#ms-orange)\"/> <!-- bande blanche en diagonale sur le r\u00e9servoir --> <path d=\"M590 350 L636 346 L586 462 L548 468 Z\" fill=\"url(#ms-blanc)\"/> <path d=\"M636 346 L586 462\" stroke=\"#C2500A\" stroke-width=\"3\" opacity=\".6\"/> <path d=\"M512 388 C552 362 640 352 704 368\" stroke=\"url(#ms-reflet)\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\" opacity=\".9\"/> <!-- bouchon de r\u00e9servoir --> <ellipse cx=\"560\" cy=\"356\" rx=\"22\" ry=\"7\" fill=\"url(#ms-chrome)\"/> <!-- ===== roue avant + fourche + garde-boue jaune ===== --> <use href=\"#ms-roue\" x=\"800\" y=\"560\"/> <path d=\"M708 334 L792 556\" stroke=\"url(#ms-fourche)\" stroke-width=\"30\" stroke-linecap=\"round\"/> <path d=\"M736 400 L800 560\" stroke=\"#7C838C\" stroke-width=\"5\" opacity=\".35\"/> <g transform=\"translate(6 -70)\"><path d=\"M660 520 C690 444 860 430 912 502 L900 522 C852 470 716 476 690 540 Z\" fill=\"url(#ms-orange)\"/> <path d=\"M684 500 C730 460 840 452 890 488\" stroke=\"url(#ms-reflet)\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\" opacity=\".8\"/></g> <!-- ===== t\u00eate de fourche : compteur, phare rond, clignotant ===== --> <path d=\"M690 330 L742 312\" stroke=\"#1C1F23\" stroke-width=\"22\" stroke-linecap=\"round\"/> <circle cx=\"742\" cy=\"300\" r=\"26\" fill=\"#1C1F23\"/><circle cx=\"742\" cy=\"300\" r=\"17\" fill=\"#3B4047\"/><circle cx=\"742\" cy=\"300\" r=\"10\" fill=\"#F5F6F8\" opacity=\".85\"/> <!-- phare --> <circle cx=\"790\" cy=\"352\" r=\"46\" fill=\"#1C1F23\"/> <circle cx=\"796\" cy=\"352\" r=\"38\" fill=\"url(#ms-chrome)\"/> <circle cx=\"800\" cy=\"352\" r=\"30\" fill=\"#FFF8EE\"/> <ellipse cx=\"792\" cy=\"342\" rx=\"12\" ry=\"8\" fill=\"#fff\"/> <!-- clignotant avant --> <path d=\"M760 392 L800 400\" stroke=\"#1C1F23\" stroke-width=\"7\" stroke-linecap=\"round\"/> <rect x=\"796\" y=\"390\" width=\"34\" height=\"22\" rx=\"8\" fill=\"#F29A1D\"/> <!-- guidon, leviers, r\u00e9troviseurs ronds --> <path d=\"M640 300 C660 280 690 276 720 286 L752 282\" stroke=\"#202327\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/> <path d=\"M640 300 L612 318\" stroke=\"#202327\" stroke-width=\"16\" stroke-linecap=\"round\"/> <path d=\"M660 290 L640 226\" stroke=\"#2B2E33\" stroke-width=\"7\" stroke-linecap=\"round\"/> <ellipse cx=\"636\" cy=\"210\" rx=\"20\" ry=\"27\" fill=\"#1C1F23\"/><ellipse cx=\"632\" cy=\"206\" rx=\"10\" ry=\"16\" fill=\"#5A6068\"/> <path d=\"M710 282 L728 214\" stroke=\"#2B2E33\" stroke-width=\"7\" stroke-linecap=\"round\"/> <ellipse cx=\"732\" cy=\"196\" rx=\"20\" ry=\"27\" fill=\"#1C1F23\"/><ellipse cx=\"728\" cy=\"192\" rx=\"10\" ry=\"16\" fill=\"#5A6068\"/> </svg> ";
+let lancementEnCours = null;
+function cacherLancement() { return lancementEnCours || (lancementEnCours = derouleLancement()); }
+async function derouleLancement() {
   const c = $('#chargement'); if (!c) return;
   const reste = 1400 - (Date.now() - DEBUT); if (reste > 0) await pause(reste);
+  const l = c.querySelector('.lancement');
+  if (l) {
+    l.classList.add('sortie'); await pause(250);
+    l.outerHTML = `<div class="lancement-moto"><div class="lm-visuel">${MOTO_LANCEMENT_SVG}</div>
+      <h1>Moto <span>Fikisha</span></h1><p>${ESPACE === 'chauffeur' ? 'Espace chauffeur' : 'Votre moto en quelques minutes'}</p></div>`;
+    await pause(2000);
+  }
   c.classList.add('fini'); setTimeout(() => c.remove(), 350);
 }
+let suiviLance = false;
 async function surSession(session) {
   E.session = session;
   await cacherLancement();
+  // Lien « Partager mon trajet » : un proche suit la course sans compte ni connexion
+  const jeton = new URLSearchParams(location.search).get('suivi');
+  if (jeton && APP.suivi) { if (!suiviLance) { suiviLance = true; fermerEcran?.(); APP.suivi(jeton); } return; }
   if (!session) { demarre = false; if (!E.inscriptionEnCours) ecranBienvenue(); return; }
   if (demarre || E.inscriptionEnCours) return;
   try {
@@ -1687,6 +1989,43 @@ function style3D(base) {
   return { version: 8, glyphs: base.glyphs, sources: { [src]: base.sources[src] }, layers };
 }
 
+/* ---------- Réseaux Mobile Money (CinetPay RDC) : grandes tuiles à toucher ---------- */
+const LOGOS_RESEAUX = {
+  vodacom: 'data:image/webp;base64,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',
+  airtel: 'data:image/webp;base64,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',
+  orange: 'data:image/webp;base64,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'
+};
+const RESEAUX_MM = [
+  { code: 'MPESA_CD', nom: 'M-Pesa', sous: 'Vodacom', logo: LOGOS_RESEAUX.vodacom, fond: '#e40615' },
+  { code: 'AIRTEL_CD', nom: 'Airtel Money', sous: 'Airtel', logo: LOGOS_RESEAUX.airtel, fond: '#ffffff' },
+  { code: 'OM_CD', nom: 'Orange Money', sous: 'Orange', logo: LOGOS_RESEAUX.orange, fond: '#111820' },
+  { code: 'AFRICELL_CD', nom: 'Africell Money', sous: 'Africell', logo: null, fond: '#6d2077' }];
+function tuilesReseaux(choisi) {
+  return `<div class="tuiles-reseaux" role="radiogroup" aria-label="Réseau Mobile Money">${RESEAUX_MM.map(r => `<button type="button" role="radio" aria-checked="${r.code === choisi}"
+    class="tuile-reseau ${r.code === choisi ? 'actif' : ''}" data-op="${r.code}">
+    <span class="logo-reseau" style="background:${r.fond}">${r.logo ? `<img src="${r.logo}" alt="${r.sous}">` : `<em>${r.sous}</em>`}</span>
+    <b>${r.nom}</b><span class="coche"><i class="fa-solid fa-check"></i></span></button>`).join('')}</div>`;
+}
+function brancherReseaux(racine, surChoix) {
+  racine.querySelectorAll('.tuile-reseau').forEach(b => b.onclick = () => {
+    racine.querySelectorAll('.tuile-reseau').forEach(x => { x.classList.toggle('actif', x === b); x.setAttribute('aria-checked', x === b); });
+    surChoix(b.dataset.op);
+  });
+}
+
+/* Carte participative : envoyer ou passer (les deux sont toujours possibles) */
+Object.assign(ACTIONS, {
+  contrib_envoyer: el => tenter(async () => {
+    const id = el.dataset.v, c = CONTRIB.etat[id]; if (!c) return;
+    const nom = ($('#nom-' + id)?.value || '').trim(); if (nom.length < 2) return toast('Écrivez le nom de l’endroit, ou touchez « Passer ».', true);
+    const r = await CONTRIB.envoyer(nom, c.p, c.moment); CONTRIB.marquer(c.p); delete CONTRIB.etat[id];
+    toast(r === 'existe' ? 'Merci ! Ce nom était déjà proposé, il gagne un vote.' : 'Merci ! Vous aidez la carte Fikisha.'); CONTRIB.apres(id);
+  }, el),
+  contrib_passer: el => { const id = el.dataset.v, c = CONTRIB.etat[id]; if (c) CONTRIB.marquer(c.p); delete CONTRIB.etat[id]; CONTRIB.apres(id); },
+});
+document.addEventListener('input', e => { const id = (e.target.id || '').replace(/^nom-/, ''); if (e.target.id?.startsWith('nom-') && CONTRIB.etat[id]) CONTRIB.etat[id].texte = e.target.value; });
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id?.startsWith('nom-') && CONTRIB.etat[e.target.id.slice(4)]) { e.preventDefault(); document.querySelector(`[data-a=contrib_envoyer][data-v="${e.target.id.slice(4)}"]`)?.click(); } });
+
 /* Fikisha — application Client : je cherche où je vais, je commande une moto depuis ma position */
 const APP = {
   role: 'client', sousTitre: '',
@@ -1698,6 +2037,7 @@ const APP = {
     <path d="M240 72 l-14 -16 a18 18 0 1 1 28 0 z" fill="#ff7a1a" stroke="#fff" stroke-width="4"/><circle cx="240" cy="44" r="6" fill="#fff"/></svg>`,
   introInscription: 'Votre nom, votre numéro et un mot de passe.',
   sansProfil: ecranNom,
+  suivi: pageSuivi,
   demarrer
 };
 function ecranNom() {
@@ -1732,14 +2072,29 @@ async function demarrer() {
   const active = await rpc('ma_commande_active').catch(() => null);
   if (active) { K.commande = active; await suivre(); } else setTimeout(proposerNotation, 1500);
   rendre();
+  setTimeout(() => { if (!K.autour) apercuProches(); }, 1500);
+  ouvrirRejoindre();
   setInterval(() => K.commande && suivre(), 4000);
   setInterval(() => !K.commande && apercuProches(), 20000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden && K.commande) suivre(); });
 }
+// Lien « Partager ma position » reçu sur WhatsApp : la destination est déjà la position de mon ami
+async function ouvrirRejoindre() {
+  const q = new URLSearchParams(location.search), r = positionDansTexte('rejoindre=' + (q.get('rejoindre') || '') + (q.get('nom') ? '&nom=' + encodeURIComponent(q.get('nom')) : ''));
+  if (!q.get('rejoindre') || !r || K.commande) return;
+  try { history.replaceState(null, '', location.pathname); } catch (e) {}
+  await rejoindrePosition(r);
+}
+async function rejoindrePosition(r) {
+  const a = await adresseDe(r.lat, r.lng).catch(() => '');
+  await definirDestination({ lat: r.lat, lng: r.lng, nom: r.nom ? `Position de ${r.nom}` : 'Position partagée', detail: a.split(',').slice(0, 2).join(',') || 'Point partagé sur WhatsApp' });
+  toast(r.nom ? `Destination : ${r.nom}. Touchez « Commander une moto ».` : 'Destination : la position partagée. Touchez « Commander une moto ».');
+}
+ACTIONS.rejoindre_colle = () => { const r = positionDansTexte(K.recherche); if (r) rejoindrePosition(r); };
 ACTIONS.recentrer = () => {
   K.centrer = true;
   if (K.marqueChauffeur && K.gps) { CARTE.fitBounds(L.latLngBounds([[K.gps.lat, K.gps.lng], K.marqueChauffeur.getLatLng()]).pad(0.3), { maxZoom: 17 }); return toast('Vous et votre chauffeur'); }
-  if (K.gps) { CARTE.setView([K.gps.lat, K.gps.lng], 17, { animate: true }); toast(`Votre position (± ${K.gps.precision} m)`); }
+  if (K.gps) { centrerVisible([K.gps.lat, K.gps.lng], 17); toast(`Votre position (± ${K.gps.precision} m)`); }
   else toast(K.erreurGps || 'Recherche de votre position… Activez la localisation du téléphone.', !!K.erreurGps);
 };
 
@@ -1748,8 +2103,10 @@ function surGps(p) {
   deplacer(K.marqueMoi, [p.lat, p.lng], p.vitesse);
   if (!K.marqueChauffeur && !K.dest && p.cap != null && !isNaN(p.cap)) orienter(K.marqueMoi, p.cap);
   if (premier && !K.commande) apercuProches();
+  // Liste « École, Église… » ouverte avant la position : on la refait autour de l'appareil
+  if (K.categorie && (premier || !K.catPos || distanceM(K.catPos, p) > 300)) relancerCategorie();
   if (BOUSSOLE.mode === 'suivre') cadrerSuivi();
-  else if ((premier || K.centrer) && !K.choixCarte && !K.dest && !(K.etat && K.etat.chauffeur)) CARTE.setView([p.lat, p.lng], premier ? 16 : CARTE.getZoom());
+  else if ((premier || K.centrer) && !K.choixCarte && !K.dest && !(K.etat && K.etat.chauffeur)) centrerVisible([p.lat, p.lng], premier ? 16 : undefined);
   if (!K.dernierePos || distanceM(K.dernierePos, p) > 40) {
     K.dernierePos = p;
     adresseDe(p.lat, p.lng).then(a => { K.adresse = a; const el = $('#adresse'); if (el) el.textContent = a; });
@@ -1761,24 +2118,32 @@ function surGps(p) {
 
 /* ---------- Motos autour (sans tracer de route : la carte reste lisible) ---------- */
 async function apercuProches() {
-  if (K.commande || !K.gps) return;
-  const liste = await rpc('chauffeurs_autour', { p_lat: K.gps.lat, p_lng: K.gps.lng }).catch(() => null);
+  if (K.commande) return;
+  const c = K.gps || (CARTE ? { lat: CARTE.getCenter().lat, lng: CARTE.getCenter().lng } : null); if (!c) return;
+  const liste = await rpc('chauffeurs_autour', { p_lat: c.lat, p_lng: c.lng }).catch(() => null);
   if (!liste || K.commande) return;
   K.autour = liste;
   K.marquesAutour.forEach(m => m.remove());
-  K.marquesAutour = liste.map((c, i) => L.marker([c.lat, c.lng], { icon: ICONES.veste(null, i ? 40 : 50, c.photo, true), zIndexOffset: i ? 500 : 900, interactive: false }).addTo(CARTE));
-  K.marquesAutour.forEach((m, i) => orienter(m, capVers([liste[i].lat, liste[i].lng], [K.gps.lat, K.gps.lng])));
-  K.proche = liste.length ? await itineraire({ lat: liste[0].lat, lng: liste[0].lng }, K.gps).catch(() => null) : null;
+  // Symbole moto vu du dessus, tourné vers le client (comme dans les applis de VTC)
+  K.marquesAutour = liste.map((x, i) => L.marker([x.lat, x.lng], { icon: L.divIcon({ className: '', iconSize: [30, 60], iconAnchor: [15, 30],
+    html: `<div class="moto-libre" style="transform:rotate(${Math.round(capVers([x.lat, x.lng], [c.lat, c.lng]) || 0)}deg)">${ICONES.motoDessus(30)}</div>` }),
+    zIndexOffset: i ? 500 : 900, interactive: false }).addTo(CARTE));
+  K.proche = liste.length && K.gps ? await itineraire({ lat: liste[0].lat, lng: liste[0].lng }, K.gps).catch(() => null) : null;
   const el = $('#proche'); if (el) el.outerHTML = carteProche();
 }
 function effacerApercu() { K.marquesAutour.forEach(m => m.remove()); K.marquesAutour = []; K.proche = null; }
+// Illustration de la moto Fikisha (blanc et orange) pour la carte « Moto Fikisha » de l'accueil
+const MOTO_FIKISHA_SVG = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"40 160 940 550\" class=\"moto-fk-svg\"> <defs> <linearGradient id=\"mf-orange\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#FFB07A\"/><stop offset=\".35\" stop-color=\"#FF7A1A\"/><stop offset=\"1\" stop-color=\"#D9590A\"/> </linearGradient> <linearGradient id=\"mf-blanc\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\".55\" stop-color=\"#F0F1F3\"/><stop offset=\"1\" stop-color=\"#CDD1D7\"/> </linearGradient> <linearGradient id=\"mf-selle\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#55595F\"/><stop offset=\".25\" stop-color=\"#34373C\"/><stop offset=\"1\" stop-color=\"#16181B\"/> </linearGradient> <linearGradient id=\"mf-chrome\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\".3\" stop-color=\"#D9DDE2\"/><stop offset=\".55\" stop-color=\"#8F969F\"/><stop offset=\".75\" stop-color=\"#E9ECEF\"/><stop offset=\"1\" stop-color=\"#7A818A\"/> </linearGradient> <linearGradient id=\"mf-alu\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#F3F5F7\"/><stop offset=\".6\" stop-color=\"#C3C8CE\"/><stop offset=\"1\" stop-color=\"#8C939C\"/> </linearGradient> <linearGradient id=\"mf-fourche\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"> <stop offset=\"0\" stop-color=\"#8E959E\"/><stop offset=\".4\" stop-color=\"#FFFFFF\"/><stop offset=\"1\" stop-color=\"#9AA1AA\"/> </linearGradient> <radialGradient id=\"mf-pneu\" cx=\".5\" cy=\".5\" r=\".5\"> <stop offset=\".72\" stop-color=\"#2C3035\"/><stop offset=\".9\" stop-color=\"#16181C\"/><stop offset=\"1\" stop-color=\"#0C0D10\"/> </radialGradient> <radialGradient id=\"mf-ombre\" cx=\".5\" cy=\".5\" r=\".5\"> <stop offset=\"0\" stop-color=\"#000\" stop-opacity=\".30\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0\"/> </radialGradient> <linearGradient id=\"mf-reflet\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"> <stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".95\"/><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/> </linearGradient> <!-- jante alu 5 branches --> <g id=\"mf-roue\"> <circle r=\"140\" fill=\"url(#mf-pneu)\"/> <circle r=\"128\" fill=\"none\" stroke=\"#3A3E44\" stroke-width=\"3\" stroke-dasharray=\"6 9\"/> <circle r=\"104\" fill=\"#1B1D21\"/> <circle r=\"100\" fill=\"none\" stroke=\"url(#mf-alu)\" stroke-width=\"12\"/> <g fill=\"url(#mf-alu)\"> <path d=\"M-9 -20 L-14 -96 L14 -96 L9 -20 Z\"/> <path d=\"M-9 -20 L-14 -96 L14 -96 L9 -20 Z\" transform=\"rotate(72)\"/> <path d=\"M-9 -20 L-14 -96 L14 -96 L9 -20 Z\" transform=\"rotate(144)\"/> <path d=\"M-9 -20 L-14 -96 L14 -96 L9 -20 Z\" transform=\"rotate(216)\"/> <path d=\"M-9 -20 L-14 -96 L14 -96 L9 -20 Z\" transform=\"rotate(288)\"/> </g> <circle r=\"34\" fill=\"url(#mf-alu)\"/><circle r=\"34\" fill=\"none\" stroke=\"#7F868F\" stroke-width=\"2\"/> <circle r=\"12\" fill=\"#5E646C\"/><circle r=\"5\" fill=\"#E5E8EB\"/> </g> </defs> <ellipse cx=\"520\" cy=\"672\" rx=\"420\" ry=\"30\" fill=\"url(#mf-ombre)\"/> <!-- ===== roue arri\u00e8re + amortisseur ===== --> <use href=\"#mf-roue\" x=\"250\" y=\"560\"/> <!-- garde-boue arri\u00e8re noir et bavette --> <path d=\"M96 520 C110 448 200 404 300 420 L296 440 C210 428 132 468 118 528 Z\" fill=\"#1F2226\"/><path d=\"M96 520 L86 556 L104 560 L118 528 Z\" fill=\"#1F2226\"/> <!-- bras oscillant --> <path d=\"M250 560 L520 540\" stroke=\"#1C1F23\" stroke-width=\"22\" stroke-linecap=\"round\"/> <!-- amortisseur arri\u00e8re (ressort) --> <g transform=\"translate(286 452) rotate(14)\"> <rect x=\"-12\" y=\"0\" width=\"24\" height=\"112\" rx=\"6\" fill=\"#26292E\"/> <g stroke=\"url(#mf-chrome)\" stroke-width=\"6\" stroke-linecap=\"round\"> <line x1=\"-15\" y1=\"16\" x2=\"15\" y2=\"22\"/><line x1=\"-15\" y1=\"30\" x2=\"15\" y2=\"36\"/><line x1=\"-15\" y1=\"44\" x2=\"15\" y2=\"50\"/> <line x1=\"-15\" y1=\"58\" x2=\"15\" y2=\"64\"/><line x1=\"-15\" y1=\"72\" x2=\"15\" y2=\"78\"/><line x1=\"-15\" y1=\"86\" x2=\"15\" y2=\"92\"/> </g> <circle cy=\"0\" r=\"10\" fill=\"url(#mf-chrome)\"/><circle cy=\"112\" r=\"10\" fill=\"url(#mf-chrome)\"/> </g> <!-- ===== cadre ===== --> <path d=\"M330 432 L470 410 L620 360 L700 330\" stroke=\"#1C1F23\" stroke-width=\"18\" stroke-linecap=\"round\" fill=\"none\"/> <path d=\"M480 420 L530 540 M620 360 L640 520\" stroke=\"#1C1F23\" stroke-width=\"16\" stroke-linecap=\"round\"/> <!-- porte-bagage arri\u00e8re --> <path d=\"M88 398 L178 398 M88 398 L96 430 L180 432 M124 398 L130 432 M158 398 L162 432\" stroke=\"#202327\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/> <path d=\"M176 432 L218 520\" stroke=\"#202327\" stroke-width=\"10\" stroke-linecap=\"round\"/> <!-- feu arri\u00e8re et clignotant --> <rect x=\"74\" y=\"440\" width=\"34\" height=\"26\" rx=\"8\" fill=\"#D63A3F\"/><rect x=\"78\" y=\"444\" width=\"14\" height=\"8\" rx=\"3\" fill=\"#FF8A8E\"/> <circle cx=\"72\" cy=\"486\" r=\"11\" fill=\"#F29A1D\"/> <!-- ===== moteur ===== --> <g> <path d=\"M498 470 L618 452 L640 560 C640 600 610 626 566 626 L520 626 C490 626 474 604 478 578 Z\" fill=\"url(#mf-alu)\"/> <!-- cylindre \u00e0 ailettes --> <path d=\"M560 452 L640 436 L660 524 L582 540 Z\" fill=\"#B8BEC5\"/> <g stroke=\"#7E858E\" stroke-width=\"5\"> <line x1=\"566\" y1=\"466\" x2=\"644\" y2=\"450\"/><line x1=\"569\" y1=\"480\" x2=\"647\" y2=\"464\"/><line x1=\"572\" y1=\"494\" x2=\"650\" y2=\"478\"/> <line x1=\"575\" y1=\"508\" x2=\"653\" y2=\"492\"/><line x1=\"578\" y1=\"522\" x2=\"656\" y2=\"506\"/> </g> <circle cx=\"540\" cy=\"580\" r=\"34\" fill=\"#DDE1E5\" stroke=\"#8C939C\" stroke-width=\"4\"/> <circle cx=\"540\" cy=\"580\" r=\"12\" fill=\"#9AA1AA\"/> <path d=\"M478 560 L470 610\" stroke=\"#1C1F23\" stroke-width=\"10\" stroke-linecap=\"round\"/> <!-- s\u00e9lecteur / repose-pied --> <path d=\"M500 632 L560 640\" stroke=\"#1C1F23\" stroke-width=\"12\" stroke-linecap=\"round\"/> </g> <!-- ===== \u00e9chappement chrom\u00e9 ===== --> <path d=\"M650 520 C690 560 680 610 620 632 L330 646\" stroke=\"url(#mf-chrome)\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"/> <path d=\"M120 610 C120 596 132 586 150 586 L420 590 C440 590 450 602 450 616 C450 630 440 640 420 640 L150 642 C132 642 120 630 120 616 Z\" fill=\"url(#mf-chrome)\"/> <rect x=\"104\" y=\"598\" width=\"26\" height=\"34\" rx=\"9\" fill=\"#9097A0\"/> <path d=\"M300 590 L300 642\" stroke=\"#9AA1AA\" stroke-width=\"4\" opacity=\".6\"/> <!-- ===== cache lat\u00e9ral : blanc (arri\u00e8re) ===== --> <path d=\"M352 440 L500 418 C520 470 512 520 482 552 L414 560 C386 530 362 490 352 440 Z\" fill=\"url(#mf-blanc)\"/> <path d=\"M370 452 L494 434\" stroke=\"url(#mf-reflet)\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\".8\"/> <text x=\"446\" y=\"498\" text-anchor=\"middle\" transform=\"rotate(-7 446 498)\" font-family=\"Inter, Arial Black, Arial, sans-serif\" font-weight=\"900\" font-size=\"29\" letter-spacing=\".5\" fill=\"#1C2430\">FIKISHA</text> <rect x=\"402\" y=\"508\" width=\"88\" height=\"6\" rx=\"3\" fill=\"#FF7A1A\" transform=\"rotate(-7 446 498)\"/> <!-- ===== selle longue ===== --> <path d=\"M120 392 C126 372 160 366 220 368 L450 380 C480 382 512 388 520 404 C524 418 512 430 488 432 L330 446 C250 452 170 448 136 438 C116 430 112 410 120 392 Z\" fill=\"url(#mf-selle)\"/> <path d=\"M150 380 C230 374 380 380 500 396\" stroke=\"#6E737A\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" opacity=\".6\"/> <!-- ===== r\u00e9servoir jaune (l'avant) avec la diagonale blanc / jaune ===== --> <path d=\"M488 404 C500 366 560 346 640 344 C690 344 720 360 724 386 C728 418 700 442 650 452 L540 470 C506 474 480 448 488 404 Z\" fill=\"url(#mf-orange)\"/> <!-- bande blanche en diagonale sur le r\u00e9servoir --> <path d=\"M590 350 L636 346 L586 462 L548 468 Z\" fill=\"url(#mf-blanc)\"/> <path d=\"M636 346 L586 462\" stroke=\"#C2500A\" stroke-width=\"3\" opacity=\".6\"/> <path d=\"M512 388 C552 362 640 352 704 368\" stroke=\"url(#mf-reflet)\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\" opacity=\".9\"/> <!-- bouchon de r\u00e9servoir --> <ellipse cx=\"560\" cy=\"356\" rx=\"22\" ry=\"7\" fill=\"url(#mf-chrome)\"/> <!-- ===== roue avant + fourche + garde-boue jaune ===== --> <use href=\"#mf-roue\" x=\"800\" y=\"560\"/> <path d=\"M708 334 L792 556\" stroke=\"url(#mf-fourche)\" stroke-width=\"30\" stroke-linecap=\"round\"/> <path d=\"M736 400 L800 560\" stroke=\"#7C838C\" stroke-width=\"5\" opacity=\".35\"/> <g transform=\"translate(6 -70)\"><path d=\"M660 520 C690 444 860 430 912 502 L900 522 C852 470 716 476 690 540 Z\" fill=\"url(#mf-orange)\"/> <path d=\"M684 500 C730 460 840 452 890 488\" stroke=\"url(#mf-reflet)\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\" opacity=\".8\"/></g> <!-- ===== t\u00eate de fourche : compteur, phare rond, clignotant ===== --> <path d=\"M690 330 L742 312\" stroke=\"#1C1F23\" stroke-width=\"22\" stroke-linecap=\"round\"/> <circle cx=\"742\" cy=\"300\" r=\"26\" fill=\"#1C1F23\"/><circle cx=\"742\" cy=\"300\" r=\"17\" fill=\"#3B4047\"/><circle cx=\"742\" cy=\"300\" r=\"10\" fill=\"#F5F6F8\" opacity=\".85\"/> <!-- phare --> <circle cx=\"790\" cy=\"352\" r=\"46\" fill=\"#1C1F23\"/> <circle cx=\"796\" cy=\"352\" r=\"38\" fill=\"url(#mf-chrome)\"/> <circle cx=\"800\" cy=\"352\" r=\"30\" fill=\"#FFF8EE\"/> <ellipse cx=\"792\" cy=\"342\" rx=\"12\" ry=\"8\" fill=\"#fff\"/> <!-- clignotant avant --> <path d=\"M760 392 L800 400\" stroke=\"#1C1F23\" stroke-width=\"7\" stroke-linecap=\"round\"/> <rect x=\"796\" y=\"390\" width=\"34\" height=\"22\" rx=\"8\" fill=\"#F29A1D\"/> <!-- guidon, leviers, r\u00e9troviseurs ronds --> <path d=\"M640 300 C660 280 690 276 720 286 L752 282\" stroke=\"#202327\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/> <path d=\"M640 300 L612 318\" stroke=\"#202327\" stroke-width=\"16\" stroke-linecap=\"round\"/> <path d=\"M660 290 L640 226\" stroke=\"#2B2E33\" stroke-width=\"7\" stroke-linecap=\"round\"/> <ellipse cx=\"636\" cy=\"210\" rx=\"20\" ry=\"27\" fill=\"#1C1F23\"/><ellipse cx=\"632\" cy=\"206\" rx=\"10\" ry=\"16\" fill=\"#5A6068\"/> <path d=\"M710 282 L728 214\" stroke=\"#2B2E33\" stroke-width=\"7\" stroke-linecap=\"round\"/> <ellipse cx=\"732\" cy=\"196\" rx=\"20\" ry=\"27\" fill=\"#1C1F23\"/><ellipse cx=\"728\" cy=\"192\" rx=\"10\" ry=\"16\" fill=\"#5A6068\"/> </svg> ";
 function carteProche() {
-  if (!K.autour) return `<div class="moto-proche" id="proche"><span class="spin"></span><span>Recherche des motos autour de vous…</span></div>`;
-  if (!K.autour.length) return `<div class="moto-proche" id="proche"><i class="fa-solid fa-motorcycle"></i><span><b>Aucune moto en ligne près de vous</b><small>Vous pouvez commander : nous chercherons pendant 4 minutes.</small></span></div>`;
-  const it = K.proche;
-  return `<div class="moto-proche" id="proche"><i class="fa-solid fa-motorcycle"></i>
-    <span><b>${it ? `Moto la plus proche à ${minutes(it.duree)} min` : 'Motos disponibles'}</b><small>${K.autour.length} en ligne · ${etoiles(K.autour[0].note_moyenne, 11)} ${texteNote(K.autour[0].note_moyenne, K.autour[0].nb_avis)}</small></span></div>`;
+  const n = K.autour ? K.autour.length : null, it = K.proche;
+  const sous = n == null ? '<span class="spin mini-spin"></span> Recherche…'
+    : !n ? 'Aucune en ligne'
+    : it ? `à ${minutes(it.duree)} min · ${n} en ligne` : `${n} en ligne`;
+  return `<button class="carte-moto-fk" id="proche" data-a="focus_recherche" aria-label="Moto Fikisha">
+    <span class="cmf-visuel">${MOTO_FIKISHA_SVG}</span>
+    <span class="cmf-txt"><small>${sous}</small></span></button>`;
 }
+ACTIONS.focus_recherche = () => { const i = $('#recherche'); if (i) { $('#feuille').deplier?.(); i.focus(); } };
 
 /* ---------- Recherche de la destination ----------
    1) base de lieux Fikisha (Supabase) : instantanée, tolère les fautes, lieux proches et populaires d'abord
@@ -1809,6 +2174,46 @@ async function chercherLocal(q, categorie = null) {
   const c = ici();
   const l = await rpc('chercher_lieux', { p_q: q, p_lat: c.lat, p_lng: c.lng, p_categorie: categorie, p_limite: categorie ? 15 : 8 });
   return (l || []).map(x => ({ id: x.id, nom: x.nom, detail: x.detail, categorie: x.categorie, lat: x.lat, lng: x.lng, dist: K.gps ? x.distance_m : null, source: 'local' }));
+}
+/* ---------- Lieux autour de l'appareil, en temps réel (OpenStreetMap / Nominatim) : rien n'est lu dans la base ---------- */
+const TYPES_CAT = {
+  marche: ['marketplace', 'supermarket'], sante: ['hospital', 'clinic', 'pharmacy'], ecole: ['school', 'college', 'university', 'kindergarten'],
+  eglise: ['place_of_worship'], transport: ['bus_station', 'aerodrome'], hotel: ['hotel', 'guest_house'], banque: ['bank', 'atm'],
+  station: ['fuel'], restaurant: ['restaurant', 'fast_food', 'cafe'],
+};
+const TYPES_OSM = { school: 'École', college: 'Collège · Institut', university: 'Université', kindergarten: 'École maternelle', hospital: 'Hôpital', clinic: 'Clinique', pharmacy: 'Pharmacie',
+  marketplace: 'Marché', supermarket: 'Supermarché', bank: 'Banque', atm: 'Distributeur', fuel: 'Station-service', restaurant: 'Restaurant', fast_food: 'Fast-food', cafe: 'Café',
+  hotel: 'Hôtel', guest_house: 'Maison d’hôtes', bus_station: 'Gare routière', aerodrome: 'Aéroport', place_of_worship: 'Lieu de culte' };
+const attendre = ms => new Promise(r => setTimeout(r, ms));
+async function nominatimType(type, c, rayon, signal) {
+  const dLat = rayon / 111000, dLng = rayon / (111000 * Math.cos(c.lat * Math.PI / 180));
+  const url = `https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&accept-language=fr&limit=50&bounded=1&amenity=${type}`
+    + `&viewbox=${(c.lng - dLng).toFixed(5)},${(c.lat + dLat).toFixed(5)},${(c.lng + dLng).toFixed(5)},${(c.lat - dLat).toFixed(5)}`;
+  const r = await fetch(url, { signal }); if (!r.ok) throw new Error('Carte indisponible (' + r.status + ')');
+  return r.json();
+}
+async function chercherAutour(categorie) {
+  const c = ici(), types = TYPES_CAT[categorie]; if (!types) return [];
+  const charger = async rayon => {
+    const ctrl = new AbortController(), t = setTimeout(() => ctrl.abort(), 12000);
+    try {
+      // une petite demande par type, légèrement décalées (règles d'usage d'OpenStreetMap)
+      const res = await Promise.allSettled(types.map((ty, i) => attendre(i * 250).then(() => nominatimType(ty, c, rayon, ctrl.signal))));
+      const ok = res.filter(x => x.status === 'fulfilled'); if (!ok.length) throw res[0].reason;
+      const vus = new Set();
+      return ok.flatMap(x => x.value).map(e => {
+        const a = e.address || {}, nom = e.name || a[e.type] || a.amenity; if (!nom) return null;
+        const lat = Number(e.lat), lng = Number(e.lon), cle = simple(nom) + Math.round(lat * 2000) + Math.round(lng * 2000);
+        if (vus.has(cle)) return null; vus.add(cle);
+        const type = TYPES_OSM[e.type] || CATEGORIES[categorie][0];
+        const zone = [a.road, a.suburb || a.neighbourhood || a.quarter].filter(Boolean).join(', ');
+        return { nom, detail: [type, zone].filter(Boolean).join(' · '), categorie, lat, lng, dist: distanceM(c, { lat, lng }), source: 'osm' };
+      }).filter(Boolean).sort((x, y) => x.dist - y.dist);
+    } finally { clearTimeout(t); }
+  };
+  let l = await charger(2500);
+  if (l.length < 6) l = await charger(8000); // peu de lieux tout près : on élargit
+  return l.slice(0, 20).map(x => ({ ...x, dist: K.gps ? x.dist : null }));
 }
 async function chercherPhoton(q, signal) {
   const c = ici();
@@ -1841,6 +2246,8 @@ function chercherLieu(q) {
   K.recherche = q; K.categorie = null; clearTimeout(minuteurRecherche); clearTimeout(minuteurExterne);
   const n = ++numeroRecherche;
   if (q.trim().length < 2) { K.resultats = null; K.externe = false; majResultats(); return; }
+  const colle = positionDansTexte(q);
+  if (colle) { K.resultats = null; const z = $('#resultats'); if (z) z.innerHTML = `<button class="lieu-res carte" data-a="rejoindre_colle"><i class="fa-solid fa-location-dot"></i><span><b>${colle.nom ? 'Position de ' + esc(colle.nom) : 'Position partagée'}</b><small>Aller à ce point (${colle.lat.toFixed(4)}, ${colle.lng.toFixed(4)})</small></span></button>`; return; }
   majResultats(!K.resultats);
   minuteurRecherche = setTimeout(async () => {
     const local = await chercherLocal(q).catch(() => []);
@@ -1860,8 +2267,17 @@ function chercherLieu(q) {
 ACTIONS.categorie = el => tenter(async () => {
   const c = el.dataset.v; K.categorie = c; K.recherche = ''; const i = $('#recherche'); if (i) i.value = '';
   K.resultats = null; majResultats(true);
-  K.resultats = await chercherLocal('', c); K.nbLocal = K.resultats.length; majResultats();
+  if (!K.gps) await attendreGps(4000); // quelques secondes pour avoir la vraie position avant de chercher autour
+  await relancerCategorie();
 });
+async function relancerCategorie() {
+  const c = K.categorie; if (!c) return;
+  K.catPos = K.gps ? { lat: K.gps.lat, lng: K.gps.lng } : null;
+  K.erreurCat = null; let r = [];
+  try { r = await chercherAutour(c); } catch (e) { K.erreurCat = 'Impossible de charger les lieux autour de vous. Vérifiez la connexion internet.'; }
+  if (K.categorie !== c) return; K.resultats = r; K.nbLocal = r.length; majResultats();
+}
+const attendreGps = ms => new Promise(ok => { const t0 = Date.now(), v = setInterval(() => { if (K.gps || Date.now() - t0 > ms) { clearInterval(v); ok(); } }, 200); });
 function ligneLieu(x, i, source) {
   const icone = source === 'r' ? 'fa-clock-rotate-left' : iconeCat(x.categorie);
   return `<button class="lieu-res" data-a="choisir_lieu" data-v="${i}" data-s="${source}"><i class="fa-solid ${icone}"></i>
@@ -1881,9 +2297,11 @@ function majResultats(enCours = false) {
   const q = K.recherche.trim();
   if (K.categorie) {
     const [nom] = CATEGORIES[K.categorie] || ['Lieux'];
-    z.innerHTML = `<div class="groupe ligne-groupe"><span>${esc(nom)} · les plus proches</span><button class="lien" data-a="fermer_categorie">Fermer</button></div>`
+    z.innerHTML = `<div class="groupe ligne-groupe"><span>${esc(nom)} · ${K.gps ? 'autour de vous' : 'centre-ville'}</span><button class="lien" data-a="fermer_categorie">Fermer</button></div>`
+      + (!K.gps && !enCours && K.resultats ? `<p class="alerte-gps"><i class="fa-solid fa-location-crosshairs"></i> Position introuvable : lieux autour du centre-ville. Activez la localisation pour voir ceux près de vous.</p>` : '')
       + (enCours || !K.resultats ? `<p class="muted centre" style="margin:14px 0"><span class="spin petit-spin"></span></p>`
-        : K.resultats.length ? K.resultats.map((x, i) => ligneLieu(x, i, 'q')).join('') : `<p class="muted centre" style="margin:14px 0">Aucun lieu de ce type trouvé près de vous.</p>`)
+        : K.erreurCat ? `<p class="muted centre" style="margin:14px 0">${esc(K.erreurCat)}</p><button class="btn btn-gris" style="min-height:48px;font-size:17px;margin-bottom:10px" data-a="reessayer_categorie">Réessayer</button>`
+        : K.resultats.length ? K.resultats.map((x, i) => ligneLieu(x, i, 'q')).join('') : `<p class="muted centre" style="margin:14px 0">Aucun lieu de ce type trouvé dans un rayon de 8 km.</p>`)
       + boutonCarte('Si le lieu n’apparaît pas dans la liste');
     return;
   }
@@ -1903,6 +2321,7 @@ function majResultats(enCours = false) {
     + (K.externe ? `<p class="muted centre petit" style="margin:10px 0"><span class="spin petit-spin"></span> Recherche d’autres lieux…</p>` : '')
     + boutonCarte('Si le lieu n’apparaît pas dans la liste');
 }
+ACTIONS.reessayer_categorie = () => tenter(async () => { K.resultats = null; K.erreurCat = null; majResultats(true); await relancerCategorie(); });
 ACTIONS.fermer_categorie = () => { K.categorie = null; K.resultats = null; majResultats(); };
 ACTIONS.choisir_lieu = el => {
   const l = el.dataset.s === 'r' ? recents() : K.resultats || [];
@@ -1933,7 +2352,7 @@ ACTIONS.enregistrer_favori = el => tenter(async () => {
 // Point choisi sur la carte : le client peut lui donner un nom (proposé à l'admin, aide les autres clients)
 ACTIONS.nommer_point = el => tenter(async () => {
   const i = $('#nom-point'), nom = (i?.value || '').trim(); if (nom.length < 2) return toast('Écrivez le nom de l’endroit.', true);
-  const r = await rpc('proposer_lieu', { p_nom: nom, p_lat: K.dest.lat, p_lng: K.dest.lng });
+  const nomAjoute = AL.nom; const r = await rpc('proposer_lieu', { p_nom: nom, p_lat: K.dest.lat, p_lng: K.dest.lng });
   K.dest = { ...K.dest, nom, carte: false }; memoriser({ lat: K.dest.lat, lng: K.dest.lng, nom, detail: K.dest.detail });
   toast(r === 'limite' ? 'Nom enregistré pour vous.' : 'Merci ! Ce lieu aidera les autres clients.'); rendre();
 }, el);
@@ -1941,7 +2360,15 @@ ACTIONS.nommer_point = el => tenter(async () => {
 async function definirDestination(d) {
   if (K.gps && distanceM(K.gps, d) < 100) return toast('Cette destination est juste à côté de vous.', true);
   K.dest = d; K.recherche = ''; K.resultats = null; K.categorie = null; memoriser({ lat: d.lat, lng: d.lng, nom: d.nom, detail: d.detail });
-  if (!K.marqueDest) K.marqueDest = L.marker([d.lat, d.lng], { icon: ICONES.destination(), zIndexOffset: 950 }).addTo(CARTE);
+  if (!K.marqueDest) {
+    K.marqueDest = L.marker([d.lat, d.lng], { icon: ICONES.destination(), zIndexOffset: 950, draggable: true, autoPan: true }).addTo(CARTE);
+    // Glisser le drapeau pour corriger la destination
+    K.marqueDest.on('dragend', async () => {
+      const p = K.marqueDest.getLatLng(), a = await adresseDe(p.lat, p.lng).catch(() => 'Point choisi sur la carte');
+      K.dest = { lat: p.lat, lng: p.lng, nom: a.split(',')[0] || 'Point choisi', detail: a.split(',').slice(1).join(',').trim() || 'Point choisi sur la carte', carte: true };
+      rendre(); await calculerTrajet(false); toast('Destination déplacée');
+    });
+  }
   else K.marqueDest.setLatLng([d.lat, d.lng]);
   rendre(); $('#feuille').deplier?.();
   await calculerTrajet(true);
@@ -1977,7 +2404,7 @@ ACTIONS.valider_choix_carte = el => tenter(async () => {
 
 /* ---------- Feuille du bas ---------- */
 function rendre() {
-  const f = $('#feuille'); if (!f || K.choixCarte) return;
+  const f = $('#feuille'); if (!f || K.choixCarte) return; majPiluleSecurite();
   const e = K.etat, s = e ? e.statut : null;
   if (!K.commande || !e || s === 'annulee') return K.dest ? rendreTrajet() : rendreRecherche();
   if (s === 'recherche') return rendreAttente();
@@ -1991,12 +2418,14 @@ const ligneDepart = () => `<div class="etape-lieu"><span class="pastille-lieu de
 
 function rendreRecherche() {
   $('#feuille').innerHTML = `<div class="poignee"></div>
-    <h2 class="titre-feuille">Où allez-vous ?</h2>
+    <div class="entete-accueil"><div class="ea-txt"><div class="salut">${salutation()} ${esc(prenom(E.profil?.nom))} <span>· Karibu !</span></div>
+      <h2 class="titre-feuille">Où allez-vous${estSoir() ? ' ce soir' : ''} ?</h2></div>${carteProche()}</div>
     ${ligneDepart()}
     <label class="champ-dest"><span class="pastille-lieu arrivee"></span>
-      <input id="recherche" type="search" placeholder="Quartier, avenue, marché, hôpital…" autocomplete="off" enterkeyhint="search" value="${esc(K.recherche)}" aria-label="Destination"></label>
-    <div id="resultats" class="resultats"></div>
-    ${carteProche()}`;
+      <input id="recherche" type="search" placeholder="Quartier, avenue, lieu…" autocomplete="off" enterkeyhint="search" value="${esc(K.recherche)}" aria-label="Destination">
+      <button class="sur-carte" data-a="choisir_sur_carte" aria-label="Placer la destination sur la carte"><i class="fa-solid fa-map-pin"></i></button></label>
+    <div class="actions-rapides"><button data-a="partager_position"><i class="fa-brands fa-whatsapp"></i>Ma position</button><button data-a="ajouter_lieu"><i class="fa-solid fa-plus"></i>Ajouter un lieu</button></div>
+    <div id="resultats" class="resultats"></div>`;
   const i = $('#recherche');
   i.addEventListener('input', () => chercherLieu(i.value));
   i.addEventListener('focus', () => $('#feuille').deplier?.());
@@ -2023,7 +2452,8 @@ function rendreTrajet() {
       <div><b>${t ? heure(Date.now() + t.duree * 1000) : '…'}</b><small>arrivée vers</small></div>
     </div>
     ${carteProche()}
-    <p class="note-prix"><i class="fa-solid fa-handshake"></i> Le prix de la course se convient directement avec le chauffeur.</p>
+    <p class="astuce-drapeau"><i class="fa-solid fa-hand-pointer"></i> Glissez le drapeau sur la carte pour corriger la destination.</p>
+    <p class="note-prix"><i class="fa-solid fa-handshake"></i> Le prix se négocie directement avec le chauffeur, avant de monter.</p>
     <button class="btn btn-jaune" data-a="commander" ${K.gps ? '' : 'disabled'}><i class="fa-solid fa-motorcycle"></i> Commander une moto</button>`;
 }
 
@@ -2041,6 +2471,8 @@ ACTIONS.commander = el => tenter(async () => {
     p_dest_lat: K.dest.lat, p_dest_lng: K.dest.lng, p_dest_adresse: [K.dest.nom, K.dest.detail].filter(Boolean).join(', '),
     p_distance_m: t ? Math.round(t.distance) : null, p_duree_s: t ? Math.round(t.duree) : null });
   VOIX.dire('Course envoyée. Recherche de la moto la plus proche.', true);
+  CONTRIB.vider(); const dep = { lat: pos.lat, lng: pos.lng };
+  CONTRIB.aDemander(dep).then(ok => { if (ok && K.commande) { CONTRIB.demander('depart', dep, 'depart'); rendre(); } });
   await suivre();
 }, el);
 
@@ -2054,14 +2486,18 @@ function rendreAttente() {
     <div class="offre-haut"><span class="spin" style="width:42px;height:42px;border-width:4px;color:var(--jaune)"></span>
       <div><div class="offre-titre" style="font-size:24px">Recherche d’une moto</div><div class="muted">${e.proposee ? 'Course proposée au chauffeur le plus proche…' : 'Nous cherchons la moto disponible la plus proche…'}</div></div></div>
     ${resumeCourse(e)}
+    ${CONTRIB.bloc('depart', 'Comment s’appelle l’endroit où vous êtes ?', 'Facultatif · la carte ne connaît pas encore ce lieu. Votre réponse aide les motards à vous trouver.', 'Ex. : Église Sainte-Marie, Arrêt Kenya…')}
     ${e.distance_m ? `<p class="muted petit" style="margin:0 2px 12px">${km(e.distance_m)} · environ ${minutes(e.duree_s)} min de trajet</p>` : ''}
     <button class="btn btn-gris" data-a="annuler">Annuler la course</button>`;
 }
 
 const ETAPES = { acceptee: 0, arrive: 1, en_course: 2 };
+CONTRIB.apres = () => rendre();
 function rendreCourse() {
   const e = K.etat, c = e.chauffeur, s = e.statut;
-  const titre = { acceptee: 'Votre moto arrive', arrive: 'Votre moto est là', en_course: 'En route vers votre destination' }[s];
+  const P = prenom(c.nom);
+  const titre = { acceptee: '✓ Course acceptée', arrive: 'Votre moto est là', en_course: 'Safari njema ! · Bon voyage' }[s];
+  const grand = { acceptee: `${P} arrive pour vous`, arrive: `${P} vous attend`, en_course: `En route avec ${P}` }[s];
   const sous = s === 'acceptee' ? (K.it ? `Arrive dans ${minutes(K.it.duree)} min · ${km(K.it.distance)}` : 'En route vers vous')
     : s === 'arrive' ? 'Le chauffeur vous attend au point de départ'
     : (K.it ? `Arrivée dans ${minutes(K.it.duree)} min · vers ${heure(Date.now() + K.it.duree * 1000)}` : 'Bonne route !');
@@ -2069,39 +2505,73 @@ function rendreCourse() {
     <div class="suivi-etapes">${['Moto en route', 'Moto arrivée', 'En course'].map((l, i) => `<span class="${i < ETAPES[s] ? 'fait' : i === ETAPES[s] ? 'actif' : ''}">${l}</span>`).join('')}</div>
     <div class="personne"><span class="photo" style="background-image:url('${urlPublique(c.photo)}')"></span>
       <div style="flex:1;min-width:0"><div class="sous" style="font-weight:700;color:var(--jaune)">${titre}</div>
-      <div class="nom coupe">${esc(c.nom)}</div><div class="sous" id="eta">${sous}</div>
-      <div class="sous">${etoiles(c.note_moyenne)} <span class="note-txt">${texteNote(c.note_moyenne, c.nb_avis)}</span></div></div>
-      ${c.photo_moto ? `<span class="photo-moto" style="background-image:url('${urlPublique(c.photo_moto)}')" title="Photo de la moto"></span>` : ''}</div>
-    <div class="plaque"><i class="fa-solid fa-motorcycle"></i> Plaque <b>${esc(c.plaque || '—')}</b><span class="muted petit">Vérifiez la plaque avant de monter</span></div>
+      <div class="nom nom-2l">${esc(grand)}</div><div class="sous" id="eta">${sous}</div>
+      <div class="sous">${etoiles(c.note_moyenne)} <span class="note-txt">${texteNote(c.note_moyenne, c.nb_avis)}</span> · <span class="petit">${esc(c.nom)}</span></div></div>
+      </div>
+    <div class="plaque">${c.photo_moto ? `<span class="photo-moto" style="background-image:url('${urlPublique(c.photo_moto)}')" title="Photo de la moto"></span>` : ''}
+      <div class="plaque-txt"><div><i class="fa-solid fa-motorcycle"></i> Plaque <b>${esc(c.plaque || '—')}</b></div><span class="muted petit">Vérifiez la moto et la plaque avant de monter</span></div></div>
+    ${s === 'acceptee' ? `<div class="approche" aria-hidden="true"><div class="barre"><i id="approche-i" style="width:${progresApproche()}%"></i><span id="approche-moto" style="left:${progresApproche()}%"><i class="fa-solid fa-motorcycle"></i></span></div></div>` : ''}
     ${s === 'arrive' ? '<div class="alerte jaune"><i class="fa-solid fa-bell"></i><div><b>Votre moto est arrivée</b><span>Rejoignez le chauffeur au point de départ.</span></div></div>' : ''}
     ${resumeCourse(e)}
+    ${s === 'en_course' ? '' : `${CONTRIB.bloc('depart', 'Comment s’appelle l’endroit où vous êtes ?', 'Facultatif · la carte ne connaît pas encore ce lieu. Votre réponse aide les motards à vous trouver.', 'Ex. : Église Sainte-Marie, Arrêt Kenya…')}`}
     <div class="duo" style="margin-bottom:10px">
       <a class="btn btn-gris" href="tel:+243${tel9(c.telephone)}"><i class="fa-solid fa-phone"></i> Appeler</a>
       <a class="btn btn-vert" href="${lienWhatsApp(c.telephone, 'Bonjour, je suis votre client Fikisha.')}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
     </div>
+    <button class="partage" data-a="partager"><i class="fa-solid fa-share-nodes"></i><span><b>Partager mon trajet</b><em>Un proche vous suit en direct jusqu’à l’arrivée</em></span></button>
     ${s === 'en_course' ? '' : '<button class="btn btn-lien" style="width:100%" data-a="annuler">Annuler la course</button>'}`;
+  majPiluleSecurite();
 }
+// La moto qui se rapproche : distance au moment de l'acceptation → 0
+function progresApproche() {
+  if (!K.it) return 4;
+  if (!K.distDepart || K.it.distance > K.distDepart) K.distDepart = Math.max(K.it.distance, 1);
+  return Math.round(Math.min(96, Math.max(4, 100 * (1 - K.it.distance / K.distDepart))));
+}
+// En course : un badge rassurant en haut de la carte
+function majPiluleSecurite() {
+  const montrer = K.etat?.statut === 'en_course'; let el = $('#pilule-securite');
+  if (!montrer) { el?.remove(); return; }
+  if (!el) { document.body.insertAdjacentHTML('beforeend', '<div class="pilule-securite masquable" id="pilule-securite"><i class="fa-solid fa-shield-halved"></i> Trajet suivi · en sécurité</div>'); }
+}
+/* Partager mon trajet : un lien qu'un proche ouvre sans compte */
+ACTIONS.partager = el => tenter(async () => {
+  const jeton = await rpc('creer_partage', { p_commande: K.commande });
+  const url = `${location.origin}${location.pathname}?suivi=${jeton}`, c = K.etat?.chauffeur || {};
+  const texte = `Je suis en moto Fikisha avec ${prenom(c.nom)} (plaque ${c.plaque || '—'}). Suivez mon trajet en direct : ${url}`;
+  if (navigator.share) { try { await navigator.share({ title: 'Mon trajet Fikisha', text: texte }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  open(`https://wa.me/?text=${encodeURIComponent(texte)}`, '_blank');
+}, el);
 function rendreFin(titre, texte, icone, couleur) {
   $('#feuille').innerHTML = `<div class="poignee"></div>
     <div class="centre" style="padding:10px 0 16px"><i class="fa-solid ${icone}" style="font-size:54px;color:${couleur}"></i>
       <div class="offre-titre" style="margin-top:10px">${titre}</div><p class="muted" style="font-size:18px;margin:6px 0 0">${texte}</p></div>
+    ${CONTRIB.bloc('destination', 'Comment s’appelle l’endroit où vous êtes arrivé ?', 'Facultatif · aidez la carte Fikisha à connaître ce lieu.', 'Ex. : Marché Mzee, Clinique Sainte-Anne…')}
     <button class="btn btn-jaune" data-a="nouvelle">Nouvelle course</button>`;
 }
 
 /* ---------- Noter le chauffeur ---------- */
+function bravoArrivee() {
+  const e = K.etat || {}, min = e.en_course_le ? Math.max(1, Math.round((Date.now() - new Date(e.en_course_le)) / 60000)) : null;
+  return `<div class="bravo"><span class="coche"><i class="fa-solid fa-check"></i></span><b>Bienvenue à destination, ${esc(prenom(E.profil?.nom))} !</b>
+    <em>${esc((e.dest_adresse || '').split(',')[0])}${e.distance_m ? ` · ${km(e.distance_m)}` : ''}${min && min < 300 ? ` en ${min} min` : ''}</em></div>`;
+}
+const MOTS_NOTE = ['Prudent', 'Poli', 'Rapide', 'Moto propre', 'Bonne conduite'];
+ACTIONS.mot_note = el => { el.classList.toggle('on'); };
 const LIBELLES_NOTE = ['', 'Très décevant', 'Décevant', 'Correct', 'Très bien', 'Excellent !'];
 function formNotation(id, c, dansVoile = false) {
   return `<div class="centre">
       <span class="photo" style="width:84px;height:84px;margin:4px auto 8px;background-image:url('${urlPublique(c?.photo)}')">${c?.photo ? '' : '<i class="fa-solid fa-user"></i>'}</span>
-      <div class="offre-titre" style="font-size:24px">Comment s’est passée la course ?</div>
-      <p class="muted" style="margin:4px 0 0">Notez ${esc((c?.nom || 'votre chauffeur').split(' ')[0])}</p></div>
+      <div class="offre-titre" style="font-size:24px">Comment était ${esc(c?.nom ? prenom(c.nom) : 'votre chauffeur')} ?</div>
+      <p class="muted" style="margin:4px 0 0">Votre avis aide les meilleurs motards</p></div>
     <div class="choix-etoiles" role="radiogroup" aria-label="Note">${[1, 2, 3, 4, 5].map(i => `<button type="button" data-a="etoile" data-v="${i}" aria-label="${i} étoile${i > 1 ? 's' : ''}"><i class="fa-solid fa-star"></i></button>`).join('')}</div>
     <p class="centre" id="libelle-note" style="min-height:22px;margin:-6px 0 10px;font-weight:600"></p>
+    <div class="mots-note">${MOTS_NOTE.map(m => `<button type="button" data-a="mot_note">${m}</button>`).join('')}</div>
     <label class="champ"><textarea id="commentaire" maxlength="500" placeholder="Un commentaire ? (facultatif)"></textarea></label>
-    <button class="btn btn-jaune" data-a="envoyer_note" data-v="${id}" disabled>Envoyer ma note</button>
+    <button class="btn btn-jaune" data-a="envoyer_note" data-v="${id}" disabled>${c?.nom ? `Merci ${esc(prenom(c.nom))} !` : 'Envoyer ma note'}</button>
     <button class="btn btn-lien" style="width:100%;color:var(--gris)" data-a="${dansVoile ? 'fermer_voile' : 'nouvelle'}">Plus tard</button>`;
 }
-function rendreNotation(id, c) { $('#feuille').innerHTML = `<div class="poignee"></div>${formNotation(id, c)}`; }
+function rendreNotation(id, c) { $('#feuille').innerHTML = `<div class="poignee"></div>${bravoArrivee()}${CONTRIB.bloc('destination', 'Comment s’appelle l’endroit où vous êtes arrivé ?', 'Facultatif · aidez la carte Fikisha à connaître ce lieu.', 'Ex. : Marché Mzee, Clinique Sainte-Anne…')}${formNotation(id, c)}`; }
 ACTIONS.etoile = el => {
   const n = Number(el.dataset.v), zone = el.parentElement; zone.dataset.note = n;
   zone.querySelectorAll('button').forEach(b => b.classList.toggle('on', Number(b.dataset.v) <= n));
@@ -2110,7 +2580,8 @@ ACTIONS.etoile = el => {
 };
 ACTIONS.envoyer_note = el => tenter(async () => {
   const note = Number(document.querySelector('.choix-etoiles').dataset.note);
-  await rpc('noter_chauffeur', { p_commande: Number(el.dataset.v), p_note: note, p_commentaire: $('#commentaire').value });
+  const mots = [...document.querySelectorAll('.mots-note .on')].map(b => b.textContent), txt = $('#commentaire').value.trim();
+  await rpc('noter_chauffeur', { p_commande: Number(el.dataset.v), p_note: note, p_commentaire: [mots.join(', '), txt].filter(Boolean).join(' · ') || null });
   K.noteEnvoyee = true; VOIX.dire('Merci pour votre note.');
   if ($('#voile')) { $('#voile').remove(); toast('Merci pour votre note !'); } else rendre();
 }, el);
@@ -2122,9 +2593,9 @@ async function proposerNotation() {
 }
 
 ACTIONS.nouvelle = () => {
-  K.noteEnvoyee = false; K.commande = null; K.etat = null; nettoyerCarte(); K.autour = null;
+  CONTRIB.vider(); K.noteEnvoyee = false; K.commande = null; K.etat = null; nettoyerCarte(); K.autour = null;
   K.dest = null; K.trajet = null; K.routeCourse.effacer(); if (K.marqueDest) { K.marqueDest.remove(); K.marqueDest = null; }
-  rendre(); if (K.gps) CARTE.setView([K.gps.lat, K.gps.lng], 16); apercuProches();
+  rendre(); if (K.gps) centrerVisible([K.gps.lat, K.gps.lng], 16); apercuProches();
 };
 ACTIONS.annuler = el => { if (confirm(K.etat?.statut === 'arrive' ? 'Votre chauffeur est déjà arrivé.\nAnnuler maintenant lui fera perdre des points de confiance. Annuler quand même ?' : 'Annuler votre course ?')) tenter(async () => {
   await rpc('annuler_commande', { p_id: K.commande }); VOIX.dire('Course annulée.', true);
@@ -2160,6 +2631,7 @@ async function suivre() {
       else if (premier) K.routeCourse.dessiner(depart, dest, { bulles: false, couleur: '#ff7a1a', pointilles: true });
       K.it = await K.route.dessiner(pos, cible, { cadrer: premier, bulleSur: 'depart', marqueDe: K.marqueChauffeur, marqueVers: e.statut === 'en_course' ? null : K.marqueMoi });
       const el = $('#eta');
+      const bi = $('#approche-i'), bm = $('#approche-moto'); if (bi && e.statut === 'acceptee') { const v = progresApproche() + '%'; bi.style.width = v; bm.style.left = v; }
       if (el) el.textContent = e.statut === 'en_course' ? `Arrivée dans ${minutes(K.it.duree)} min · vers ${heure(Date.now() + K.it.duree * 1000)}` : `Arrive dans ${minutes(K.it.duree)} min · ${km(K.it.distance)}`;
       if (e.statut === 'acceptee' && !K.annonceProche && K.it.distance < 300) { K.annonceProche = true; VOIX.dire('Votre moto est tout près.'); }
     }
@@ -2167,15 +2639,19 @@ async function suivre() {
   if (e.statut !== avant) { rendre(); $('#feuille').deplier?.(); }
 }
 function annoncer(e, avant) {
+  if (e.statut === 'terminee' && e.dest_lat != null) {
+    delete CONTRIB.etat.depart; const fin = { lat: e.dest_lat, lng: e.dest_lng };
+    CONTRIB.aDemander(fin).then(ok => { if (ok && K.etat?.statut === 'terminee') { CONTRIB.demander('destination', fin, 'destination'); rendre(); } });
+  }
   if (!avant) return;
   if (e.statut === 'acceptee') {
-    bip(2); K.annonceProche = false;
+    bip(2); K.annonceProche = false; K.distDepart = null; try { navigator.vibrate && navigator.vibrate([60, 50, 140]); } catch (x) {}
     setTimeout(() => VOIX.dire(`${e.chauffeur.nom.split(' ')[0]} a accepté votre course. Plaque ${String(e.chauffeur.plaque || '').split('').join(' ')}.`, true), 1500);
   }
   if (e.statut === 'recherche' && avant === 'acceptee') { nettoyerCarte(); VOIX.dire('Le chauffeur s’est désisté. Nous cherchons une autre moto.', true); }
   if (e.statut === 'arrive') { bip(3); VOIX.dire('Votre moto est arrivée.', true); }
   if (e.statut === 'en_course') VOIX.dire('Course démarrée. Bonne route !', true);
-  if (e.statut === 'terminee') { nettoyerCarte(); K.routeCourse.effacer(); VOIX.dire('Vous êtes arrivé. Merci d’avoir utilisé Fikisha.', true); }
+  if (e.statut === 'terminee') { confettis(); try { navigator.vibrate && navigator.vibrate([80, 60, 80, 60, 200]); } catch (x) {} nettoyerCarte(); K.routeCourse.effacer(); VOIX.dire('Vous êtes arrivé. Merci d’avoir utilisé Fikisha.', true); }
   if (e.statut === 'aucun') { nettoyerCarte(); VOIX.dire('Aucune moto disponible pour le moment.', true); }
 }
 function nettoyerCarte() {
@@ -2193,6 +2669,9 @@ ACTIONS.menu = async () => {
     <div class="poignee"></div>
     <div class="personne"><span class="photo"><i class="fa-solid fa-user"></i></span><div><div class="nom">${esc(E.profil.nom)}</div><div class="sous">${telAffiche(E.profil.telephone)}</div></div></div>
     ${cmds.length ? `<div class="groupe">Mes courses</div>${cmds.map(c => `<div class="mouv"><span class="coupe" style="max-width:62%">${esc((c.dest_adresse || 'Course').split(',')[0])}<br><small class="muted">${dateCourte(c.cree_le)}</small></span><b>${libelles[c.statut]}</b></div>`).join('')}` : ''}
+    <button class="ligne" style="width:100%;text-align:left" data-a="partager_position"><span class="ic" style="color:#25d366"><i class="fa-solid fa-location-dot"></i></span><span class="txt">Partager ma position</span></button>
+    <button class="ligne" style="width:100%;text-align:left" data-a="ajouter_lieu"><span class="ic" style="color:var(--jaune)"><i class="fa-solid fa-map-location-dot"></i></span><span class="txt">Ajouter un lieu sur la carte</span></button>
+    ${NYWELE.URL_CHAUFFEUR ? `<a class="ligne" href="${esc(NYWELE.URL_CHAUFFEUR)}" target="_blank" rel="noopener"><span class="ic" style="color:var(--jaune)"><i class="fa-solid fa-motorcycle"></i></span><span class="txt">Devenir chauffeur Fikisha</span></a>` : ''}
     ${lignesPwa()}
     <a class="ligne" href="${lienWhatsApp(NYWELE.SUPPORT_WHATSAPP, 'Bonjour, j’ai besoin d’aide avec Fikisha.')}" target="_blank" rel="noopener"><span class="ic" style="color:#25d366"><i class="fa-brands fa-whatsapp"></i></span><span class="txt">Assistance</span></a>
     <button class="ligne" style="width:100%;text-align:left;color:var(--rouge)" data-a="deconnexion"><span class="ic"><i class="fa-solid fa-arrow-right-from-bracket"></i></span><span class="txt">Se déconnecter</span></button>
@@ -2201,6 +2680,343 @@ ACTIONS.menu = async () => {
   document.body.appendChild(voile);
 };
 
+/* =====================================================================
+   SUIVI PARTAGÉ : la page qu'ouvre un proche (lien « Partager mon trajet »), sans compte
+   ===================================================================== */
+async function pageSuivi(jeton) {
+  document.body.insertAdjacentHTML('beforeend', `<div class="pilule-securite" id="pilule-suivi"><i class="fa-solid fa-shield-halved"></i> Suivi en direct · Fikisha</div><section class="feuille" id="feuille"><div class="poignee"></div><p class="centre muted">Chargement du trajet…</p></section>`);
+  creerCarte();
+  const S = { moto: null, dep: null, dest: null, cadre: false };
+  const lib = { recherche: 'Recherche d’une moto…', acceptee: 'La moto arrive au point de départ', arrive: 'La moto est au point de départ', en_course: 'En route vers la destination', terminee: 'Bien arrivé à destination', annulee: 'Course annulée', aucun: 'Aucune moto trouvée' };
+  async function maj() {
+    const d = await rpc('voir_partage', { p_token: jeton }).catch(() => null);
+    const f = $('#feuille'); if (!d) { f.innerHTML = '<div class="poignee"></div><p class="centre muted">Connexion impossible. Nouvel essai…</p>'; return; }
+    if (d.statut === 'expire') { f.innerHTML = '<div class="poignee"></div><div class="centre" style="padding:10px 0"><i class="fa-solid fa-link-slash" style="font-size:42px;color:var(--gris)"></i><div class="offre-titre" style="margin-top:8px">Ce lien n’est plus valide</div><p class="muted">Les trajets partagés restent visibles 6 heures.</p></div>'; clearInterval(S.minuteur); return; }
+    const c = d.chauffeur || {}, P = c.nom ? prenom(c.nom) : null, client = d.client ? prenom(d.client) : 'votre proche';
+    if (!S.dep && d.lat != null) S.dep = L.marker([d.lat, d.lng], { icon: ICONES.veste(), zIndexOffset: 800 }).addTo(CARTE);
+    if (!S.dest && d.dest_lat != null) S.dest = L.marker([d.dest_lat, d.dest_lng], { icon: ICONES.destination(), zIndexOffset: 900 }).addTo(CARTE);
+    if (c.lat != null) {
+      if (!S.moto) S.moto = L.marker([c.lat, c.lng], { icon: ICONES.veste(null, 60, c.photo, true), zIndexOffset: 1100 }).addTo(CARTE);
+      else deplacer(S.moto, [c.lat, c.lng]);
+    } else if (S.moto) { S.moto.remove(); S.moto = null; }
+    if (!S.cadre) { const pts = [S.moto, S.dep, S.dest].filter(Boolean).map(m => m.getLatLng()); if (pts.length) { pts.length > 1 ? cadrerRoute(pts.map(x => [x.lat, x.lng])) : centrerVisible(pts[0], 16); S.cadre = true; } }
+    const fini = d.statut === 'terminee';
+    f.innerHTML = `<div class="poignee"></div>
+      ${fini ? `<div class="bravo"><span class="coche"><i class="fa-solid fa-check"></i></span><b>${esc(client)} est bien arrivé(e) !</b><em>${esc((d.dest_adresse || '').split(',')[0])}</em></div>`
+        : `<div class="salut">Trajet de ${esc(client)}</div><h2 class="titre-feuille" style="margin-top:2px">${lib[d.statut] || ''}</h2>`}
+      ${P ? `<div class="personne"><span class="photo" style="background-image:url('${urlPublique(c.photo)}')"></span><div style="flex:1;min-width:0"><div class="nom nom-2l">Avec ${esc(P)}</div>
+        <div class="sous">${etoiles(c.note_moyenne)} · <span class="petit">${esc(c.nom)}</span></div></div></div>
+        <div class="plaque"><div class="plaque-txt"><div><i class="fa-solid fa-motorcycle"></i> Plaque <b>${esc(c.plaque || '—')}</b></div></div></div>` : ''}
+      <div class="trajet compact"><div class="etape-lieu"><span class="pastille-lieu depart"></span><span class="txt"><small>Départ</small><b class="coupe">${esc(d.adresse || '—')}</b></span></div>
+        <div class="etape-lieu"><span class="pastille-lieu arrivee"></span><span class="txt"><small>Destination</small><b class="coupe">${esc(d.dest_adresse || '—')}</b></span></div></div>
+      <p class="muted petit centre" style="margin:10px 0 0">Mise à jour automatique toutes les 5 secondes · Fikisha, Lubumbashi</p>`;
+    if (fini || d.statut === 'annulee') { clearInterval(S.minuteur); if (fini && !S.fete) { S.fete = true; confettis(); } }
+  }
+  await maj(); S.minuteur = setInterval(maj, 5000);
+}
+
+
+/* =====================================================================
+   PARTAGE DE POSITION et AJOUT DE LIEUX (client et chauffeur)
+   ===================================================================== */
+// Adresse publique de l'appli client (à remplir quand l'appli client est en ligne, ex. https://fikisha.cd/client)
+NYWELE.URL_CLIENT = NYWELE.URL_CLIENT || '';
+// Liens configurés par l'administration (Paramètres → Liens des applications)
+rpc('liens_apps').then(l => { if (l?.client) NYWELE.URL_CLIENT = l.client; if (l?.chauffeur) NYWELE.URL_CHAUFFEUR = l.chauffeur; }).catch(() => {});
+const maPosition = () => (typeof K !== 'undefined' && K.gps) || (typeof C !== 'undefined' && C.gps) || null;
+function lienClient() {
+  if (NYWELE.URL_CLIENT) return NYWELE.URL_CLIENT;
+  const web = /^https?:$/.test(location.protocol) && !/^(localhost|127\.|10\.|192\.168\.)/.test(location.hostname);
+  return web && ESPACE === 'client' ? location.origin + location.pathname : '';
+}
+/* « Partager ma position » : un proche reçoit le lien sur WhatsApp, l'ouvre et commande une moto jusqu'à moi */
+ACTIONS.partager_position = el => tenter(async () => {
+  let p = maPosition();
+  if (!p || p.precision > 80) p = await positionPrecise(8000, 40).catch(() => p);
+  if (!p) throw new Error('Activez la localisation pour partager votre position.');
+  const lat = p.lat.toFixed(6), lng = p.lng.toFixed(6), nom = prenom(E.profil?.nom || '');
+  const adresse = await adresseDe(p.lat, p.lng).catch(() => '');
+  if (!NYWELE.URL_CLIENT) await chargerLiens();
+  const base = lienClient();
+  const lien = base ? `${base}${base.includes('?') ? '&' : '?'}rejoindre=${lat},${lng}${nom ? '&nom=' + encodeURIComponent(nom) : ''}` : '';
+  const texte = `📍 Je suis ici${adresse ? ' : ' + adresse.split(',').slice(0, 2).join(',') : ''}.\n`
+    + (lien ? `Rejoins-moi en moto Fikisha (touche le lien, puis « Commander ») :\n${lien}\n` : `Rejoins-moi en moto Fikisha : ouvre l’appli Fikisha et colle ce message dans « Où allez-vous ? ».\n`)
+    + `Voir sur la carte : https://maps.google.com/?q=${lat},${lng}`;
+  if (navigator.share) { try { await navigator.share({ title: 'Ma position Fikisha', text: texte }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  open(`https://wa.me/?text=${encodeURIComponent(texte)}`, '_blank');
+}, el);
+// Lit une position dans un texte collé : lien Fikisha, lien Google Maps (q=…, @…) ou « -11.66, 27.48 »
+function positionDansTexte(t) {
+  const s = String(t || '');
+  const m = s.match(/rejoindre=(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/) || s.match(/[?&](?:q|query|ll)=(-?\d+(?:\.\d+)?),\s*(-?\d+(?:\.\d+)?)/)
+    || s.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/) || s.match(/(-?\d{1,2}\.\d{3,})\s*[,; ]\s*(-?\d{1,3}\.\d{3,})/);
+  if (!m) return null;
+  const lat = Number(m[1]), lng = Number(m[2]);
+  if (!isFinite(lat) || !isFinite(lng) || Math.abs(lat) > 90 || Math.abs(lng) > 180) return null;
+  const n = s.match(/[?&]nom=([^&\s]+)/);
+  return { lat, lng, nom: n ? decodeURIComponent(n[1].replace(/\+/g, ' ')) : null };
+}
+
+/* ---------- Ajouter un lieu : épingle « + » au centre, type de lieu, nom ---------- */
+const TYPES_LIEUX = [
+  ['Aéroport', 'transport', 'fa-plane'], ['Agence Mobile Money', 'banque', 'fa-mobile-screen-button'], ['Ambassade, consulat', 'administration', 'fa-flag'],
+  ['Arrêt de bus, parking taxi', 'transport', 'fa-bus'], ['Association religieuse', 'eglise', 'fa-hands-praying'], ['Atelier de couture', 'commerce', 'fa-scissors'],
+  ['Banque', 'banque', 'fa-building-columns'], ['Bar, terrasse', 'restaurant', 'fa-martini-glass'], ['Boîte de nuit', 'loisir', 'fa-music'],
+  ['Boulangerie', 'commerce', 'fa-bread-slice'], ['Boutique de parfum et cosmétiques', 'commerce', 'fa-spray-can-sparkles'], ['Bureau de change', 'banque', 'fa-money-bill-transfer'],
+  ['Bureau de l’état civil', 'administration', 'fa-id-card'], ['Bureau de poste', 'administration', 'fa-envelope'], ['Café', 'restaurant', 'fa-mug-hot'],
+  ['Cantine, malewa', 'restaurant', 'fa-bowl-food'], ['Centre commercial', 'commerce', 'fa-bag-shopping'], ['Centre d’affaires, bureaux', 'commerce', 'fa-building'],
+  ['Centre médical, clinique', 'sante', 'fa-house-medical'], ['Cinéma', 'loisir', 'fa-film'], ['Clinique pédiatrique', 'sante', 'fa-baby'],
+  ['Club et groupe de sport', 'loisir', 'fa-people-group'], ['Commune, mairie', 'administration', 'fa-landmark'], ['Complexe sportif', 'loisir', 'fa-dumbbell'],
+  ['Concessionnaire automobile', 'commerce', 'fa-car'], ['Distributeur de billets', 'banque', 'fa-money-bill'], ['École', 'ecole', 'fa-school'],
+  ['Église catholique', 'eglise', 'fa-church'], ['Église protestante', 'eglise', 'fa-church'], ['Église de réveil', 'eglise', 'fa-church'],
+  ['Épicerie, alimentation', 'commerce', 'fa-basket-shopping'], ['Fleuriste', 'commerce', 'fa-seedling'], ['Garage automobile', 'commerce', 'fa-screwdriver-wrench'],
+  ['Garage moto', 'commerce', 'fa-motorcycle'], ['Gare', 'transport', 'fa-train'], ['Hôpital', 'sante', 'fa-hospital'], ['Hôtel', 'hotel', 'fa-bed'],
+  ['Institut de beauté', 'commerce', 'fa-spa'], ['Joaillerie', 'commerce', 'fa-gem'], ['Laboratoire médical', 'sante', 'fa-flask'], ['Lave-auto', 'commerce', 'fa-soap'],
+  ['Librairie, papeterie', 'commerce', 'fa-book'], ['Magasin d’articles de sport', 'commerce', 'fa-futbol'], ['Magasin d’électronique, téléphones', 'commerce', 'fa-mobile'],
+  ['Magasin de vêtements', 'commerce', 'fa-shirt'], ['Marché', 'marche', 'fa-store'], ['Ministère, service de l’État', 'administration', 'fa-landmark-flag'],
+  ['Mosquée', 'eglise', 'fa-mosque'], ['Parc, jardin', 'loisir', 'fa-tree'], ['Pharmacie', 'sante', 'fa-prescription-bottle-medical'],
+  ['Point d’intérêt, attraction', 'loisir', 'fa-camera'], ['Police', 'administration', 'fa-shield-halved'], ['Quincaillerie', 'commerce', 'fa-hammer'],
+  ['Résidence, immeuble', 'lieu', 'fa-house'], ['Restaurant', 'restaurant', 'fa-utensils'], ['Salle de fête, de concert', 'loisir', 'fa-champagne-glasses'],
+  ['Salon de coiffure', 'commerce', 'fa-scissors'], ['Service d’urgence', 'sante', 'fa-truck-medical'], ['Station-service', 'station', 'fa-gas-pump'],
+  ['Stade', 'loisir', 'fa-futbol'], ['Supermarché', 'marche', 'fa-cart-shopping'], ['Théâtre', 'loisir', 'fa-masks-theater'], ['Tribunal, parquet', 'administration', 'fa-scale-balanced'],
+  ['Université, institut', 'ecole', 'fa-graduation-cap'], ['Vulcanisateur, pneus', 'commerce', 'fa-circle-dot'], ['Autre lieu', 'lieu', 'fa-location-dot']
+];
+const AL = { type: null, adresse: null, minuteur: null };
+ACTIONS.ajouter_lieu = () => {
+  $('#voile')?.remove(); if (!CARTE) return;
+  AL.type = null; AL.adresse = null; AL.nom = '';
+  document.body.classList.add('ajout-lieu');
+  document.body.insertAdjacentHTML('beforeend', `<div class="al" id="al">
+    <div class="al-haut">Vous pouvez déplacer la carte</div>
+    <div class="al-epingle" id="al-epingle"><span><i class="fa-solid fa-plus"></i></span><i class="tige"></i><i class="ombre"></i></div>
+    <button class="al-rond gauche" data-a="al_fermer" aria-label="Retour"><i class="fa-solid fa-arrow-left"></i></button>
+    <button class="al-rond droite" data-a="al_ma_position" aria-label="Ma position"><i class="fa-solid fa-location-arrow"></i></button>
+    <section class="al-feuille" id="al-feuille"><h2>Indiquez l’emplacement sur la carte</h2><p>Et saisissez les informations</p>
+      <button class="al-ligne" data-a="al_ma_position"><i class="fa-solid fa-location-dot"></i><span id="al-adresse" class="al-squelette"></span><i class="fa-solid fa-chevron-right chev"></i></button>
+      <button class="al-ligne" data-a="al_types"><i class="fa-solid fa-store"></i><span id="al-type" class="vide">Type de lieu</span><i class="fa-solid fa-chevron-right chev"></i></button>
+      <label class="al-ligne"><i class="fa-solid fa-pen"></i><input id="al-nom" placeholder="Nom" maxlength="120" autocomplete="off" enterkeyhint="done"></label>
+      <button class="al-envoyer" id="al-envoyer" data-a="al_envoyer" disabled>Suivant</button></section></div>`);
+  const fe = $('#al-feuille');
+  const majH = () => document.documentElement.style.setProperty('--al-h', fe.offsetHeight + 'px');
+  majH(); AL.obs = window.ResizeObserver ? new ResizeObserver(majH) : null; AL.obs?.observe(fe);
+  $('#al-nom').oninput = e => { AL.nom = e.target.value.trim(); majEnvoyer(); };
+  CARTE.invalidateSize();
+  const p = maPosition(); if (p) centrerSousEpingle(p); else CARTE.setZoom(Math.max(CARTE.getZoom(), 17));
+  AL.bouge = () => $('#al-epingle')?.classList.add('leve');
+  AL.pose = () => { $('#al-epingle')?.classList.remove('leve'); lireAdresse(); };
+  CARTE.on('movestart', AL.bouge); CARTE.on('moveend', AL.pose);
+  setTimeout(lireAdresse, 300);
+};
+// Point de la carte sous la pointe de l'épingle (au milieu de la partie visible, au-dessus de la feuille)
+function pointEpingle() {
+  const e = $('#al-epingle'), r = CARTE.getContainer().getBoundingClientRect(); if (!e) return CARTE.getCenter();
+  const b = e.getBoundingClientRect();
+  return CARTE.containerPointToLatLng([b.left + b.width / 2 - r.left, b.bottom - r.top]);
+}
+function lireAdresse() {
+  clearTimeout(AL.minuteur); const z = $('#al-adresse'); if (!z) return;
+  z.className = 'al-squelette'; z.textContent = '';
+  AL.minuteur = setTimeout(async () => {
+    const c = pointEpingle(); AL.point = { lat: c.lat, lng: c.lng };
+    const a = await adresseDe(c.lat, c.lng).catch(() => 'Point choisi sur la carte');
+    const zz = $('#al-adresse'); if (!zz) return; AL.adresse = a; zz.className = 'coupe'; zz.textContent = a.split(',').slice(0, 2).join(',');
+  }, 350);
+}
+function majEnvoyer() { const b = $('#al-envoyer'); if (b) b.disabled = !(AL.type && AL.nom.length >= 2); }
+// Place un point exactement sous la pointe de l'épingle (et non au centre de l'écran, caché par la feuille)
+function centrerSousEpingle(p, zoom = 18) {
+  CARTE.setView([p.lat, p.lng], zoom, { animate: false });
+  const e = $('#al-epingle'), r = CARTE.getContainer().getBoundingClientRect(); if (!e) return;
+  const b = e.getBoundingClientRect(), dy = r.height / 2 - (b.bottom - r.top);
+  if (Math.abs(dy) > 2 && CARTE.panBy) CARTE.panBy([0, dy], { animate: false });
+}
+ACTIONS.al_ma_position = () => { const p = maPosition(); if (p) centrerSousEpingle(p); else toast('Recherche de votre position… Activez la localisation.', true); };
+ACTIONS.al_fermer = () => {
+  CARTE.off('movestart', AL.bouge); CARTE.off('moveend', AL.pose); AL.obs?.disconnect();
+  $('#al')?.remove(); $('#al-types')?.remove(); document.body.classList.remove('ajout-lieu'); setTimeout(() => CARTE.invalidateSize(), 50);
+};
+ACTIONS.al_types = () => {
+  $('#al-types')?.remove(); AL.choix = AL.type;
+  document.body.insertAdjacentHTML('beforeend', `<section class="al-types" id="al-types" role="dialog" aria-label="Type de lieu">
+    <header><button data-a="al_types_fermer" aria-label="Retour"><i class="fa-solid fa-arrow-left"></i></button><h2>Type de lieu</h2><span></span></header>
+    <label class="al-cherche"><i class="fa-solid fa-magnifying-glass"></i><input id="al-cherche" placeholder="Chercher une activité" autocomplete="off" enterkeyhint="search"></label>
+    <div class="al-liste" id="al-liste"></div>
+    <div class="al-bas"><button class="al-envoyer" id="al-enreg-type" data-a="al_type_ok" ${AL.choix ? '' : 'disabled'}>Enregistrer</button></div></section>`);
+  const dessiner = () => {
+    const q = simplifier($('#al-cherche').value);
+    $('#al-liste').innerHTML = TYPES_LIEUX.map((t, i) => [t, i]).filter(([t]) => !q || simplifier(t[0]).includes(q))
+      .map(([t, i]) => `<button class="al-type ${AL.choix === i ? 'on' : ''}" data-a="al_type" data-v="${i}"><span class="ic"><i class="fa-solid ${t[2]}"></i></span><span class="txt">${esc(t[0])}</span><span class="case"><i class="fa-solid fa-check"></i></span></button>`).join('')
+      || '<p class="muted centre" style="padding:24px 0">Aucune activité trouvée. Choisissez « Autre lieu ».</p>';
+  };
+  $('#al-cherche').oninput = dessiner; dessiner();
+};
+const simplifier = t => String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’'`]/g, ' ');
+ACTIONS.al_type = el => { AL.choix = Number(el.dataset.v); document.querySelectorAll('.al-type').forEach(b => b.classList.toggle('on', b === el)); $('#al-enreg-type').disabled = false; };
+ACTIONS.al_types_fermer = () => $('#al-types')?.remove();
+ACTIONS.al_type_ok = () => {
+  AL.type = AL.choix; $('#al-types')?.remove();
+  const z = $('#al-type'); if (z) { z.textContent = TYPES_LIEUX[AL.type][0]; z.classList.remove('vide'); }
+  majEnvoyer(); if (!AL.nom) setTimeout(() => $('#al-nom')?.focus(), 60);
+};
+ACTIONS.al_envoyer = el => tenter(async () => {
+  const c = pointEpingle(), t = TYPES_LIEUX[AL.type];
+  if (!t) throw new Error('Choisissez le type de lieu.');
+  if (AL.nom.length < 2) throw new Error('Écrivez le nom du lieu.');
+  const nomAjoute = AL.nom; const r = await rpc('proposer_lieu', { p_nom: AL.nom, p_type: t[0], p_categorie: t[1], p_lat: c.lat, p_lng: c.lng });
+  ACTIONS.al_fermer();
+  if (r !== 'limite') montrerLieuAjoute({ nom: nomAjoute, detail: t[0], categorie: t[1], lat: c.lat, lng: c.lng, valide: true, a_moi: true });
+  toast(r === 'existe' ? 'Ce lieu est déjà sur la carte Fikisha : merci, il gagne un vote !'
+    : r === 'limite' ? 'Vous avez ajouté beaucoup de lieux aujourd’hui. Réessayez demain, merci !'
+    : `Merci ! « ${nomAjoute} » est sur la carte Fikisha et dans la recherche, pour tout le monde.`);
+}, el);
+
+/* ---------- Lieux affichés sur la carte : chaque lieu ajouté reste visible à son emplacement ---------- */
+const ICONES_CAT = { marche: 'fa-store', sante: 'fa-hospital', ecole: 'fa-school', eglise: 'fa-church', hotel: 'fa-bed', restaurant: 'fa-utensils', banque: 'fa-building-columns',
+  station: 'fa-gas-pump', transport: 'fa-bus', administration: 'fa-landmark', commerce: 'fa-bag-shopping', loisir: 'fa-futbol', lieu: 'fa-location-dot' };
+const COULEURS_CAT = { sante: '#e5484d', ecole: '#2f80ed', eglise: '#7b61ff', marche: '#22b04b', restaurant: '#ff7a1a', hotel: '#0ea5a4', banque: '#1c2430',
+  station: '#d97706', transport: '#0284c7', administration: '#475569', commerce: '#db2777', loisir: '#16a34a', lieu: '#ff7a1a' };
+const LC = { couche: null, marques: new Map(), minuteur: null, dernier: '' };
+function iconeLieu(l) {
+  const t = TYPES_LIEUX.find(x => String(l.detail || '').startsWith(x[0]));
+  return t ? t[2] : ICONES_CAT[l.categorie] || 'fa-location-dot';
+}
+function marqueLieu(l) {
+  const coul = COULEURS_CAT[l.categorie] || '#ff7a1a', attente = !l.valide;
+  return L.divIcon({ className: '', iconSize: [30, 30], iconAnchor: [15, 15],
+    html: `<div class="pt-lieu ${attente ? 'attente' : ''}" style="--c:${coul}"><span><i class="fa-solid ${iconeLieu(l)}"></i></span><b>${esc(l.nom)}${attente ? '<small>en attente de vérification</small>' : ''}</b></div>` });
+}
+function brancherLieuxCarte() {
+  if (!CARTE || LC.couche) return;
+  LC.couche = L.layerGroup().addTo(CARTE);
+  const maj = () => { clearTimeout(LC.minuteur); LC.minuteur = setTimeout(chargerLieuxCarte, 450); };
+  CARTE.on('moveend', maj); CARTE.on('zoomend', () => { CARTE.getContainer().classList.toggle('noms-lieux', CARTE.getZoom() >= 16); maj(); });
+  CARTE.getContainer().classList.toggle('noms-lieux', CARTE.getZoom() >= 16);
+  chargerLieuxCarte();
+}
+async function chargerLieuxCarte(force = false) {
+  if (!LC.couche) return;
+  if (CARTE.getZoom() < 15) { LC.couche.clearLayers(); LC.marques.clear(); LC.dernier = ''; return; }
+  const b = CARTE.getBounds(), cle = [b.getSouth(), b.getWest(), b.getNorth(), b.getEast()].map(x => x.toFixed(3)).join(',');
+  if (!force && cle === LC.dernier) return; LC.dernier = cle;
+  const l = await rpc('lieux_carte', { p_sud: b.getSouth(), p_ouest: b.getWest(), p_nord: b.getNorth(), p_est: b.getEast() }).catch(() => null);
+  if (!l) return;
+  LC.donnees = l; const vus = new Set();
+  l.forEach(x => {
+    const k = x.id + (x.valide ? 'v' : 'a'); vus.add(k);
+    if (LC.marques.has(k)) return;
+    const m = L.marker([x.lat, x.lng], { icon: marqueLieu(x), zIndexOffset: x.a_moi ? 300 : 100 }).addTo(LC.couche);
+    m.on('click', () => toucherLieu(x)); LC.marques.set(k, m);
+  });
+  for (const [k, m] of LC.marques) if (!vus.has(k) && !k.startsWith('nouveau')) { m.remove(); LC.marques.delete(k); }
+}
+// Toucher un lieu : le client peut y aller directement
+function toucherLieu(x) {
+  if (ESPACE === 'client' && typeof definirDestination === 'function' && !K.commande && !document.body.classList.contains('ajout-lieu')) {
+    definirDestination({ lat: x.lat, lng: x.lng, nom: x.nom, detail: x.detail || (CATEGORIES[x.categorie] || ['Lieu'])[0], categorie: x.categorie });
+  } else toast(`${x.nom}${x.detail ? ' · ' + x.detail : ''}${x.valide ? '' : ' (en attente de vérification)'}`);
+}
+// Un lieu qui vient d'être ajouté s'affiche tout de suite, sans attendre
+function montrerLieuAjoute(l) {
+  if (!LC.couche) brancherLieuxCarte();
+  const k = 'nouveau' + Date.now();
+  const m = L.marker([l.lat, l.lng], { icon: marqueLieu(l), zIndexOffset: 1200 }).addTo(LC.couche || CARTE);
+  m.on('click', () => toucherLieu(l)); LC.marques.set(k, m);
+  CARTE.getContainer().classList.add('noms-lieux');
+  if (typeof K !== 'undefined') K.centrer = false; if (typeof C !== 'undefined') C.centrer = false;
+  setTimeout(() => centrerVisible([l.lat, l.lng], Math.max(CARTE.getZoom(), 17)), 120);
+  // Dès que le serveur renvoie ce lieu, le repère provisoire laisse la place au repère définitif
+  setTimeout(() => chargerLieuxCarte(true).then(() => {
+    if ((LC.donnees || []).some(x => Math.abs(x.lat - l.lat) < 1e-4 && Math.abs(x.lng - l.lng) < 1e-4)) { m.remove(); LC.marques.delete(k); }
+  }), 1500);
+}
+const attenteLieux = setInterval(() => { if (typeof CARTE !== 'undefined' && CARTE && E.profil) { clearInterval(attenteLieux); brancherLieuxCarte(); } }, 1000);
+
+// Liens des applis réglés par l'administration (Paramètres → Liens des applications)
+async function chargerLiens() {
+  const l = await rpc('liens_apps').catch(() => null);
+  if (l) { if (l.client) NYWELE.URL_CLIENT = l.client; if (l.chauffeur) NYWELE.URL_CHAUFFEUR = l.chauffeur; }
+}
+const attenteLiens = setInterval(() => { if (E.profil) { clearInterval(attenteLiens); chargerLiens(); } }, 800);
+
+/* ---------- La carte suit la direction du téléphone par défaut ----------
+   Tourne avec le téléphone dès que la boussole répond (Android : tout de suite ; iPhone : au premier toucher).
+   Le bouton boussole permet de revenir au nord : ce choix est retenu sur le téléphone. */
+const BD = { auto: false };
+const nordChoisi = () => { try { return localStorage.getItem('moto-boussole') === 'nord'; } catch (e) { return false; } };
+// Moments où la carte doit rester droite (on la fait glisser pour placer un point, ou on regarde un trajet)
+function suiviPossible() {
+  if (!CARTE || document.body.classList.contains('choix-carte') || document.body.classList.contains('ajout-lieu')) return false;
+  if (ESPACE === 'client' && typeof K !== 'undefined' && K.dest && !K.commande) return false;
+  return true;
+}
+function verifierSuivi() {
+  if (!CARTE || typeof modeCarte !== 'function') return;
+  if (BOUSSOLE.mode === 'suivre' && !suiviPossible()) { modeCarte('nord', true); BD.auto = true; return; }
+  if (BOUSSOLE.mode !== 'suivre' && suiviPossible() && BOUSSOLE.active && !BOUSSOLE.manuelNord && !nordChoisi()) { modeCarte('suivre', true); BD.auto = true; }
+}
+function boussoleParDefaut() {
+  if (nordChoisi()) BOUSSOLE.manuelNord = true;
+  demarrerBoussole(false);
+  // iPhone : l'autorisation de la boussole ne peut être demandée qu'au toucher de l'écran
+  const auToucher = () => { if (!BOUSSOLE.demarre && !nordChoisi()) demarrerBoussole(true); };
+  document.addEventListener('touchend', auToucher, { once: true, passive: true }); document.addEventListener('click', auToucher, { once: true });
+  setInterval(verifierSuivi, 1200);
+}
+// Le choix fait avec le bouton boussole est retenu
+const boussoleBouton = ACTIONS.boussole;
+ACTIONS.boussole = async el => {
+  if (!suiviPossible() && BOUSSOLE.mode !== 'suivre') return toast('Terminez d’abord le choix sur la carte.');
+  await boussoleBouton(el);
+  try { localStorage.setItem('moto-boussole', BOUSSOLE.mode === 'suivre' ? 'suivre' : 'nord'); } catch (e) {}
+};
+// Placer un point sur la carte : la carte se remet droite tout de suite
+['choisir_sur_carte', 'ajouter_lieu'].forEach(k => { const f = ACTIONS[k]; if (!f) return;
+  ACTIONS[k] = (...a) => { if (BOUSSOLE.mode === 'suivre') modeCarte('nord', true); return f(...a); }; });
+const attenteBoussole = setInterval(() => { if (typeof CARTE !== 'undefined' && CARTE && E.profil) { clearInterval(attenteBoussole); boussoleParDefaut(); } }, 1000);
+
+/* ---------- Glisser la carte même quand elle suit la boussole ----------
+   La carte tourne avec le téléphone : on convertit le geste du doigt dans le repère de la carte tournée.
+   Après un glissement, la carte arrête de se recentrer sur moi (elle continue de tourner) ;
+   le bouton « Me localiser » la recentre et reprend le suivi. */
+const GS = { id: null, x: 0, y: 0, bouge: false, libreJusqua: 0 };
+const suiviLibre = () => Date.now() < GS.libreJusqua;
+const cadrerSuiviOrigine = cadrerSuivi;
+cadrerSuivi = function () {
+  if (suiviLibre()) return;          // l'utilisateur regarde ailleurs : on ne le ramène pas de force
+  return cadrerSuiviOrigine.apply(this, arguments);
+};
+function brancherGlisserSuivi() {
+  const c = $('#carte'); if (!c || c._glisserSuivi) return; c._glisserSuivi = true;
+  const pointeurs = new Set();
+  c.addEventListener('pointerdown', e => {
+    pointeurs.add(e.pointerId);
+    if (BOUSSOLE.mode !== 'suivre' || pointeurs.size > 1) { GS.id = null; return; }   // 2 doigts : zoom
+    GS.id = e.pointerId; GS.x = e.clientX; GS.y = e.clientY; GS.bouge = false;
+  }, true);
+  c.addEventListener('pointermove', e => {
+    if (GS.id !== e.pointerId || BOUSSOLE.mode !== 'suivre' || pointeurs.size > 1) return;
+    const dx = e.clientX - GS.x, dy = e.clientY - GS.y;
+    if (!GS.bouge && Math.hypot(dx, dy) < 6) return;
+    GS.bouge = true; GS.x = e.clientX; GS.y = e.clientY;
+    // Geste à l'écran → repère de la carte (tournée de BOUSSOLE.rot degrés)
+    const a = -(BOUSSOLE.rot || 0) * Math.PI / 180, cx = dx * Math.cos(a) - dy * Math.sin(a), cy = dx * Math.sin(a) + dy * Math.cos(a);
+    CARTE.panBy([-cx, -cy], { animate: false });
+    GS.libreJusqua = Date.now() + 45000;
+    document.body.classList.add('suivi-libre');
+  }, true);
+  const fin = e => { pointeurs.delete(e.pointerId); if (GS.id === e.pointerId) GS.id = null; };
+  c.addEventListener('pointerup', fin, true); c.addEventListener('pointercancel', fin, true);
+  // Un glissement ne doit pas être pris pour un toucher sur un lieu ou une moto
+  c.addEventListener('click', e => { if (GS.bouge) { e.stopPropagation(); e.preventDefault(); GS.bouge = false; } }, true);
+  setInterval(() => { if (!suiviLibre() && document.body.classList.contains('suivi-libre')) { document.body.classList.remove('suivi-libre'); if (BOUSSOLE.mode === 'suivre') cadrerSuivi(); } }, 2000);
+}
+// « Me localiser » : on revient sur moi et la carte reprend le suivi
+const recentrerOrigine = ACTIONS.recentrer;
+ACTIONS.recentrer = (...a) => {
+  if (BOUSSOLE.mode === 'suivre') { GS.libreJusqua = 0; document.body.classList.remove('suivi-libre'); cadrerSuivi(); return; }
+  return recentrerOrigine && recentrerOrigine(...a);
+};
+const attenteGlisser = setInterval(() => { if ($('#carte') && typeof CARTE !== 'undefined' && CARTE) { clearInterval(attenteGlisser); brancherGlisserSuivi(); } }, 800);
 </script>
 </body>
 </html>
